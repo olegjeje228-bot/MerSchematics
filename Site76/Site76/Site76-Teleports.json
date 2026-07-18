@@ -1,0 +1,64 @@
+[
+  {
+    "RoomType": 48,
+    "TargetTeleporters": [
+      {
+        "Id": -66554,
+        "Chance": 100.0
+      }
+    ],
+    "AllowedRoles": [
+      "ClassD",
+      "Scientist"
+    ],
+    "Cooldown": 0.1,
+    "TeleportFlags": 1,
+    "LockOnEvent": 0,
+    "TeleportSoundId": -1,
+    "Name": "Escape",
+    "ObjectId": 26580,
+    "ParentId": 27094,
+    "Position": {
+      "x": -9.5739975,
+      "y": -7.902,
+      "z": -29.4700012
+    },
+    "Rotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    }
+  },
+  {
+    "RoomType": 48,
+    "TargetTeleporters": [],
+    "AllowedRoles": [],
+    "Cooldown": 1,
+    "TeleportFlags": 1,
+    "LockOnEvent": 0,
+    "TeleportSoundId": -1,
+    "Name": "Tool",
+    "ObjectId": -66554,
+    "ParentId": 27094,
+    "Position": {
+      "x": -9.5739975,
+      "y": -6.557,
+      "z": -29.4700012
+    },
+    "Rotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    }
+  }
+]

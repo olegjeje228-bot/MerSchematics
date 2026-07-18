@@ -1,0 +1,60 @@
+# Whether the default player spawnpoints should be removed. Keep in mind, that given role spawnpoint will be removed only if there is at least one custom spawn point of that type.
+remove_default_spawn_points: false
+# List of possible names for ragdolls spawned by RagdollSpawnPoints.
+ragdoll_role_names:
+  ClassD:
+  - 'D-9341'
+vanilla_doors: {}
+vanilla_tesla_properties:
+  ignored_roles: []
+  ignored_items: []
+  inventory_item: true
+  damage_multiplier: 1
+doors:
+- door_type: EntranceDoor
+  is_open: false
+  is_locked: false
+  keycard_permissions: ArmoryLevelThree, ScpOverride
+  ignored_damage_sources: Grenade, Weapon
+  door_health: 500
+  lock_on_event: None
+  position:
+    x: 50.38742
+    y: 990.7059
+    z: -38.72743
+  rotation:
+    x: 0
+    y: 0
+    z: 0
+  scale:
+    x: 1.1
+    y: 1.01
+    z: 1
+  room_type: Surface
+work_stations: []
+item_spawn_points: []
+player_spawn_points: []
+ragdoll_spawn_points: []
+shooting_targets: []
+primitives: []
+light_sources: []
+room_lights: []
+teleports: []
+lockers: []
+schematics:
+- schematic_name: 'GateB'
+  culling_type: None
+  is_pickable: false
+  position:
+    x: 0
+    y: 1000
+    z: 0
+  rotation:
+    x: 0
+    y: 0
+    z: 0
+  scale:
+    x: 1
+    y: 1
+    z: 1
+  room_type: Surface

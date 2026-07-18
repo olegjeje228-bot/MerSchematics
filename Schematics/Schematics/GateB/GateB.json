@@ -1,0 +1,7852 @@
+{
+  "RootObjectId": 26096,
+  "Blocks": [
+    {
+      "Name": "a",
+      "ObjectId": 32508,
+      "ParentId": 26096,
+      "Position": {
+        "x": 113.8391,
+        "y": 5.28837442,
+        "z": -46.8627
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 15.5737972,
+        "y": 43.7210274,
+        "z": 0.532050967
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26000,
+      "ParentId": 26096,
+      "Position": {
+        "x": 119.9266,
+        "y": -4.889858,
+        "z": -34.1469421
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 24.9085865,
+        "y": 1.44339693,
+        "z": 1.48942029
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27330,
+      "ParentId": 26096,
+      "Position": {
+        "x": 119.9266,
+        "y": -2.80576015,
+        "z": -33.973175
+      },
+      "Rotation": {
+        "x": 7.26590252,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 24.9086018,
+        "y": 2.75412726,
+        "z": 1.537704
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "BEBEBEFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32048,
+      "ParentId": 26096,
+      "Position": {
+        "x": 121.0903,
+        "y": 5.87707138,
+        "z": -34.3267174
+      },
+      "Rotation": {
+        "x": 350.021271,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 22.7651348,
+        "y": 6.634667,
+        "z": 1.537704
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30434,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.874817,
+        "y": 0.5405421,
+        "z": -33.8096123
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.12093663,
+        "y": 9.684231,
+        "z": 1.53770375
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31696,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.874817,
+        "y": 4.375413,
+        "z": -34.0579834
+      },
+      "Rotation": {
+        "x": 350.021271,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.12093663,
+        "y": 9.684231,
+        "z": 1.537704
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30836,
+      "ParentId": 26096,
+      "Position": {
+        "x": 125.2149,
+        "y": 0.5405421,
+        "z": -33.81412
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 14.5,
+        "y": 9.684231,
+        "z": 1.53770375
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29850,
+      "ParentId": 26096,
+      "Position": {
+        "x": 112.761024,
+        "y": 0.530799866,
+        "z": -32.77173
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.44400859,
+        "y": 4.800495,
+        "z": 0.913980246
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29742,
+      "ParentId": 26096,
+      "Position": {
+        "x": 114.614021,
+        "y": -1.23820043,
+        "z": -33.0346
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.27379942,
+        "y": 1.5822885,
+        "z": 0.2556904
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "BEBEBEFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25488,
+      "ParentId": 26096,
+      "Position": {
+        "x": 114.58004,
+        "y": 2.06991649,
+        "z": -33.218174
+      },
+      "Rotation": {
+        "x": 315.387573,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 8.132033,
+        "y": 1.51734567,
+        "z": 0.206700176
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32696,
+      "ParentId": 26096,
+      "Position": {
+        "x": 111.514725,
+        "y": 0.9945998,
+        "z": -33.0172348
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 276.410431,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": -5.12524462,
+        "y": 1.57484257,
+        "z": 0.2396261
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32572,
+      "ParentId": 26096,
+      "Position": {
+        "x": 114.529129,
+        "y": 0.497253358,
+        "z": -33.76766
+      },
+      "Rotation": {
+        "x": 0.9094378,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.97583961,
+        "y": 4.71168947,
+        "z": 0.9139805
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "00000069",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25648,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.446938,
+        "y": -4.889858,
+        "z": -51.235527
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 8.29206,
+        "y": 1.44339693,
+        "z": 1.48941958
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24304,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.249176,
+        "y": -2.42523074,
+        "z": -50.051
+      },
+      "Rotation": {
+        "x": 6.430969,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.93437,
+        "y": 3.53959751,
+        "z": 1.59579456
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "BEBEBEFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34658,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.114174,
+        "y": 0.5405421,
+        "z": -51.235527
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 8.29206,
+        "y": 9.684231,
+        "z": 1.53770387
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28156,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.413,
+        "y": -4.889858,
+        "z": -34.4477
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 4.690475,
+        "y": 1.44339693,
+        "z": 1.48941958
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29834,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.183029,
+        "y": -2.13353062,
+        "z": -34.4477
+      },
+      "Rotation": {
+        "x": 6.430969,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 4.69047546,
+        "y": 4.11427069,
+        "z": 1.59579468
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "BEBEBEFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30082,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.114189,
+        "y": 0.5405421,
+        "z": -35.1352158
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.065803,
+        "y": 9.684231,
+        "z": 1.53770387
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32542,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.114227,
+        "y": 2.7802,
+        "z": -42.3160324
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 9.519598,
+        "y": 5.205274,
+        "z": 1.53770387
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34808,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.3146,
+        "y": 4.0695,
+        "z": -42.47793
+      },
+      "Rotation": {
+        "x": 351.0057,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 17.31728,
+        "y": 9.038293,
+        "z": 1.53770375
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28948,
+      "ParentId": 26096,
+      "Position": {
+        "x": 139.15,
+        "y": -4.889858,
+        "z": -46.9898
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 42.04814,
+        "y": 1.44339693,
+        "z": 1.48941922
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25172,
+      "ParentId": 26096,
+      "Position": {
+        "x": 139.0884,
+        "y": 5.297,
+        "z": -46.7128
+      },
+      "Rotation": {
+        "x": 351.0057,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 41.49219,
+        "y": 6.18873262,
+        "z": 1.537703
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27340,
+      "ParentId": 26096,
+      "Position": {
+        "x": 139.482758,
+        "y": 0.5405421,
+        "z": -53.0437431
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 32.13567,
+        "y": 9.684231,
+        "z": 1.537703
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29146,
+      "ParentId": 26096,
+      "Position": {
+        "x": 139.325546,
+        "y": -2.61,
+        "z": -54.6111
+      },
+      "Rotation": {
+        "x": 6.430969,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 26.7379665,
+        "y": 3.14262152,
+        "z": 1.59644389
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "BEBEBEFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28978,
+      "ParentId": 26096,
+      "Position": {
+        "x": 141.85,
+        "y": 0.5405421,
+        "z": -34.19
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 32.13567,
+        "y": 9.684231,
+        "z": 1.537703
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27226,
+      "ParentId": 26096,
+      "Position": {
+        "x": 140.9189,
+        "y": 0.2246,
+        "z": -36.2904
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 154.351212,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.18458629,
+        "y": 5.4356184,
+        "z": 1.53770328
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30790,
+      "ParentId": 26096,
+      "Position": {
+        "x": 141.45,
+        "y": 0.4523,
+        "z": -31.2808
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 18.6927929,
+        "y": 4.98009825,
+        "z": 1.537703
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31592,
+      "ParentId": 26096,
+      "Position": {
+        "x": 140.93,
+        "y": -2.0,
+        "z": -33.9866
+      },
+      "Rotation": {
+        "x": 79.1193542,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 14.06614,
+        "y": 3.14262128,
+        "z": 1.59644425
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "BEBEBEFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29808,
+      "ParentId": 26096,
+      "Position": {
+        "x": 139.2592,
+        "y": -3.1985,
+        "z": -34.3924
+      },
+      "Rotation": {
+        "x": 6.430969,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 15.1737957,
+        "y": 1.95816755,
+        "z": 1.59644389
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "BEBEBEFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24536,
+      "ParentId": 26096,
+      "Position": {
+        "x": 141.098,
+        "y": 1.813,
+        "z": -31.6235
+      },
+      "Rotation": {
+        "x": 285.4894,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 11.9439945,
+        "y": 3.20974755,
+        "z": 1.53770316
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33452,
+      "ParentId": 26096,
+      "Position": {
+        "x": 139.67,
+        "y": 0.2071,
+        "z": -31.9604
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.103096,
+        "y": 5.51005363,
+        "z": 1.537703
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "00000069",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24894,
+      "ParentId": 26096,
+      "Position": {
+        "x": 123.7137,
+        "y": -4.8899,
+        "z": -50.035
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 31.870739,
+        "y": 1.44339693,
+        "z": 1.48942029
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29798,
+      "ParentId": 26096,
+      "Position": {
+        "x": 123.7137,
+        "y": -0.1695,
+        "z": -50.5448532
+      },
+      "Rotation": {
+        "x": 7.26590252,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 31.87074,
+        "y": 8.06952,
+        "z": 1.537703
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "BEBEBEFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23588,
+      "ParentId": 26096,
+      "Position": {
+        "x": 123.5613,
+        "y": 1.6185,
+        "z": -50.4121475
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 32.1764221,
+        "y": 11.840785,
+        "z": 1.53770375
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35182,
+      "ParentId": 26096,
+      "Position": {
+        "x": 114.3732,
+        "y": 3.9906,
+        "z": -50.2315
+      },
+      "Rotation": {
+        "x": 350.021271,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 13.8001862,
+        "y": 8.902714,
+        "z": 1.53770363
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33214,
+      "ParentId": 26096,
+      "Position": {
+        "x": 115.154137,
+        "y": 0.530799866,
+        "z": -33.13514
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 13.57795,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.79010344,
+        "y": 4.800495,
+        "z": 0.913980663
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27830,
+      "ParentId": 26096,
+      "Position": {
+        "x": 133.700089,
+        "y": -4.889858,
+        "z": -29.8598366
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.68189,
+        "y": 1.44339693,
+        "z": 1.48941886
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33424,
+      "ParentId": 26096,
+      "Position": {
+        "x": 133.620087,
+        "y": 4.38844252,
+        "z": -29.8598366
+      },
+      "Rotation": {
+        "x": 351.0057,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.68189764,
+        "y": 9.684232,
+        "z": 1.537703
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26490,
+      "ParentId": 26096,
+      "Position": {
+        "x": 133.370087,
+        "y": 0.5405421,
+        "z": -29.8598366
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.68189,
+        "y": 9.684231,
+        "z": 1.5377028
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "E0E0E0FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34778,
+      "ParentId": 26096,
+      "Position": {
+        "x": 133.53009,
+        "y": -2.61,
+        "z": -29.9398346
+      },
+      "Rotation": {
+        "x": 6.430969,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.520597,
+        "y": 3.14262152,
+        "z": 1.59644389
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "BEBEBEFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31854,
+      "ParentId": 26096,
+      "Position": {
+        "x": 134.783,
+        "y": -4.889858,
+        "z": -26.7419968
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.41063237,
+        "y": 1.44339693,
+        "z": 1.4894191
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35126,
+      "ParentId": 26096,
+      "Position": {
+        "x": 138.052,
+        "y": -4.889858,
+        "z": -26.7419968
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.41063237,
+        "y": 1.44339693,
+        "z": 1.4894191
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23802,
+      "ParentId": 26096,
+      "Position": {
+        "x": 134.783,
+        "y": 0.3678,
+        "z": -26.7399979
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.41063237,
+        "y": 9.9286375,
+        "z": 1.4894191
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "A1A1A1FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25042,
+      "ParentId": 26096,
+      "Position": {
+        "x": 138.052,
+        "y": 0.3678,
+        "z": -26.7399979
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.41063237,
+        "y": 9.9286375,
+        "z": 1.4894191
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "A1A1A1FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25186,
+      "ParentId": 26096,
+      "Position": {
+        "x": 136.462,
+        "y": 1.3153,
+        "z": -26.7399979
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.76935613,
+        "y": 8.03326,
+        "z": 1.4894191
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "A1A1A1FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23840,
+      "ParentId": 26096,
+      "Position": {
+        "x": 136.462,
+        "y": -1.5809,
+        "z": -26.8167953
+      },
+      "Rotation": {
+        "x": 0.9094378,
+        "y": 180.0,
+        "z": 180.0
+      },
+      "Scale": {
+        "x": -1.56641817,
+        "y": 2.29853225,
+        "z": 0.5152348
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "A1A1A1FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34314,
+      "ParentId": 26096,
+      "Position": {
+        "x": 109.161865,
+        "y": 0.428142071,
+        "z": -42.01029
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 10.5632792,
+        "y": 1.67917538,
+        "z": 3.796522
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24264,
+      "ParentId": 26096,
+      "Position": {
+        "x": 133.17,
+        "y": 0.428142071,
+        "z": -26.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.07816529,
+        "y": 15.0154285,
+        "z": 2.112055
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24844,
+      "ParentId": 26096,
+      "Position": {
+        "x": 140.1054,
+        "y": 0.428142071,
+        "z": -26.44
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.936752,
+        "y": 15.0154285,
+        "z": 1.583843
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24176,
+      "ParentId": 26096,
+      "Position": {
+        "x": 136.39,
+        "y": -0.29,
+        "z": -26.1105
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.400254637,
+        "y": 15.0154285,
+        "z": 1.44126093
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35022,
+      "ParentId": 26096,
+      "Position": {
+        "x": 136.39,
+        "y": 2.37,
+        "z": -26.1105
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.400254637,
+        "y": 15.0154285,
+        "z": 1.44126093
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23686,
+      "ParentId": 26096,
+      "Position": {
+        "x": 140.57,
+        "y": 5.28837442,
+        "z": -46.8627
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 8.778782,
+        "y": 43.7210274,
+        "z": 0.532050967
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29066,
+      "ParentId": 26096,
+      "Position": {
+        "x": 131.9636,
+        "y": 5.28837442,
+        "z": -32.2141
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 25.88703,
+        "y": 14.4214487,
+        "z": 0.532050967
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25058,
+      "ParentId": 26096,
+      "Position": {
+        "x": 121.37,
+        "y": 5.5544,
+        "z": -44.912
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.7671644,
+        "y": 0.7671643,
+        "z": 11.6366816
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "222222FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24206,
+      "ParentId": 26096,
+      "Position": {
+        "x": 136.4992,
+        "y": 5.5544,
+        "z": -45.1039
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.7287294,
+        "y": 0.7671643,
+        "z": 12.0214939
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "222222FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34804,
+      "ParentId": 26096,
+      "Position": {
+        "x": 128.333,
+        "y": 5.5544,
+        "z": -50.73
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 89.99995,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.7671644,
+        "y": 0.7671643,
+        "z": 16.3183384
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "222222FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33366,
+      "ParentId": 26096,
+      "Position": {
+        "x": 128.9248,
+        "y": 5.5544,
+        "z": -39.0828
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 89.99995,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.792749345,
+        "y": 0.7671643,
+        "z": 15.8787584
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "222222FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34686,
+      "ParentId": 26096,
+      "Position": {
+        "x": 121.498962,
+        "y": 6.9656,
+        "z": -45.3137
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 12.6047449,
+        "y": 3.29051638,
+        "z": 13.0437346
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "5E5E5EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30976,
+      "ParentId": 26096,
+      "Position": {
+        "x": 136.425842,
+        "y": 7.8818,
+        "z": -49.098
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.00001,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 20.1738834,
+        "y": 5.1227603,
+        "z": 36.0285149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "5E5E5EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24180,
+      "ParentId": 26096,
+      "Position": {
+        "x": 124.8845,
+        "y": 6.9656,
+        "z": -50.4096336
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -24.0434036,
+        "y": 3.290516,
+        "z": 1.20633221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "5E5E5EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34734,
+      "ParentId": 26096,
+      "Position": {
+        "x": 140.4899,
+        "y": 15.9775,
+        "z": -39.1831665
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": -5.008956E-06,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -64.07339,
+        "y": 21.3142681,
+        "z": 1.20633221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "5E5E5EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32908,
+      "ParentId": 26096,
+      "Position": {
+        "x": 140.3687,
+        "y": 25.3286324,
+        "z": -49.0663
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 63.705307,
+        "y": 20.1097851,
+        "z": 1.94273376
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "5E5E5EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32380,
+      "ParentId": 26096,
+      "Position": {
+        "x": 108.611465,
+        "y": 16.1251,
+        "z": -49.0346
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 20.0465755,
+        "y": 21.60948,
+        "z": 0.156524733
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "5E5E5EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28426,
+      "ParentId": 26096,
+      "Position": {
+        "x": 140.244,
+        "y": 14.9993,
+        "z": -59.044693
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 63.45831,
+        "y": 24.54411,
+        "z": 0.07641721
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "5E5E5EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28264,
+      "ParentId": 26096,
+      "Position": {
+        "x": 134.0982,
+        "y": 4.8716,
+        "z": -16.957531
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 49.9773331,
+        "y": 10.3276911,
+        "z": 2.098538
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29320,
+      "ParentId": 26096,
+      "Position": {
+        "x": 129.02,
+        "y": -3.6285,
+        "z": -18.0099
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.368343,
+        "y": 6.90283155,
+        "z": 2.1122663
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "222222FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28324,
+      "ParentId": 26096,
+      "Position": {
+        "x": 133.17,
+        "y": 6.7781,
+        "z": -50.888
+      },
+      "Rotation": {
+        "x": 335.285675,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.84596908,
+        "y": 2.7312336,
+        "z": 1.798837
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34340,
+      "ParentId": 26096,
+      "Position": {
+        "x": 136.1657,
+        "y": -5.2198,
+        "z": -28.4767
+      },
+      "Rotation": {
+        "x": 88.1812439,
+        "y": 180.000153,
+        "z": 0.000157742747
+      },
+      "Scale": {
+        "x": 6.88445854,
+        "y": 8.298618,
+        "z": 1.90165985
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23668,
+      "ParentId": 26096,
+      "Position": {
+        "x": 123.463,
+        "y": -5.088058,
+        "z": -48.57
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 32.2910728,
+        "y": 5.73429871,
+        "z": 1.99148381
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30274,
+      "ParentId": 26096,
+      "Position": {
+        "x": 123.463,
+        "y": -5.0881,
+        "z": -35.4374
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 32.2910728,
+        "y": 5.71794128,
+        "z": 1.99148381
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "2E2E2EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31712,
+      "ParentId": 26096,
+      "Position": {
+        "x": 123.463,
+        "y": -5.49625826,
+        "z": -41.9802
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 32.2910728,
+        "y": 8.214001,
+        "z": 1.99148381
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "CCCCCCFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24508,
+      "ParentId": 26096,
+      "Position": {
+        "x": 122.8246,
+        "y": -5.394048,
+        "z": -38.77826
+      },
+      "Rotation": {
+        "x": 57.5819664,
+        "y": 0.0,
+        "z": 180.0
+      },
+      "Scale": {
+        "x": 33.7295265,
+        "y": 1.15053344,
+        "z": 0.6363707
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24494,
+      "ParentId": 26096,
+      "Position": {
+        "x": 122.8272,
+        "y": -5.394048,
+        "z": -45.22014
+      },
+      "Rotation": {
+        "x": 57.5819664,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 33.7222672,
+        "y": 1.15053368,
+        "z": 0.6363706
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34924,
+      "ParentId": 26096,
+      "Position": {
+        "x": 121.9163,
+        "y": 5.78,
+        "z": -44.4
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 30.0542774,
+        "y": 45.97637,
+        "z": 179.007675
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "5E5E5EFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34048,
+      "ParentId": 26096,
+      "Position": {
+        "x": 44.4194,
+        "y": -5.9328,
+        "z": -46.72808
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 13.270999,
+        "y": 11.2122965,
+        "z": 1.583843
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34830,
+      "ParentId": 26096,
+      "Position": {
+        "x": 61.577,
+        "y": -3.6317,
+        "z": -32.4614
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.77417064,
+        "y": 3.70482016,
+        "z": -0.305713326
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23822,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.7924,
+        "y": -3.6317,
+        "z": -32.4614
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.76501584,
+        "y": 3.70482016,
+        "z": -0.305713326
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26740,
+      "ParentId": 26096,
+      "Position": {
+        "x": 63.6812,
+        "y": -2.32971,
+        "z": -32.4614
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.60261941,
+        "y": 1.10095227,
+        "z": -0.305713326
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26370,
+      "ParentId": 26096,
+      "Position": {
+        "x": 44.432,
+        "y": -4.2433,
+        "z": -42.7914
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 12.9266176,
+        "y": 8.000381,
+        "z": 4.158126
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29896,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.78845,
+        "y": -5.2566,
+        "z": -39.62568
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 47.0778542,
+        "y": 14.6342592,
+        "z": -0.166716874
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30068,
+      "ParentId": 26096,
+      "Position": {
+        "x": 107.731972,
+        "y": -5.388863,
+        "z": -42.1325
+      },
+      "Rotation": {
+        "x": 71.81945,
+        "y": 270.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.8529213,
+        "y": 8.404947,
+        "z": 0.6292894
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "CCCCCCFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25276,
+      "ParentId": 26096,
+      "Position": {
+        "x": 107.5697,
+        "y": -1.2302,
+        "z": -42.01029
+      },
+      "Rotation": {
+        "x": 62.7545624,
+        "y": 90.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 3.59212041,
+        "y": 8.212386,
+        "z": -0.102159157
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24604,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.277,
+        "y": -2.62534857,
+        "z": -45.41696
+      },
+      "Rotation": {
+        "x": 337.202484,
+        "y": 180.0,
+        "z": 180.0
+      },
+      "Scale": {
+        "x": 45.4617233,
+        "y": -1.50549626,
+        "z": 1.47316575
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "333333FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26860,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.277,
+        "y": -4.61453342,
+        "z": -45.4169426
+      },
+      "Rotation": {
+        "x": 22.7975273,
+        "y": 180.0,
+        "z": 180.0
+      },
+      "Scale": {
+        "x": 45.4617233,
+        "y": -1.50549626,
+        "z": 1.47316587
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "333333FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35030,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.1488,
+        "y": -3.4804,
+        "z": -45.7075
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": -5.008956E-06,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 45.7032166,
+        "y": 7.19839668,
+        "z": -5.626
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28392,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.1422,
+        "y": -2.81436443,
+        "z": -42.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 45.726368,
+        "y": 0.332049459,
+        "z": 1.29872775
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "CCCCCCFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25442,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.1433,
+        "y": -2.229226,
+        "z": -43.17898
+      },
+      "Rotation": {
+        "x": 299.94574,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 45.7281952,
+        "y": 2.34035373,
+        "z": 1.41264176
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34944,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.1433,
+        "y": -2.22916985,
+        "z": -40.819294
+      },
+      "Rotation": {
+        "x": 299.94574,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 45.7282,
+        "y": 2.34035373,
+        "z": 1.20039344
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24946,
+      "ParentId": 26096,
+      "Position": {
+        "x": 135.489,
+        "y": 0.4281,
+        "z": -26.1105
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.400254637,
+        "y": 15.0154285,
+        "z": 1.44126093
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26042,
+      "ParentId": 26096,
+      "Position": {
+        "x": 137.303,
+        "y": 0.4281,
+        "z": -26.1105
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.400254637,
+        "y": 15.0154285,
+        "z": 1.44126093
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33568,
+      "ParentId": 26096,
+      "Position": {
+        "x": 136.39,
+        "y": -2.687,
+        "z": -26.1105
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.400254637,
+        "y": 15.0154285,
+        "z": 1.44126093
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34824,
+      "ParentId": 26096,
+      "Position": {
+        "x": 106.5266,
+        "y": -4.1008,
+        "z": -46.0785
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.19988346,
+        "y": 2.58745933,
+        "z": 1.56112075
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "CCCCCCFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23556,
+      "ParentId": 26096,
+      "Position": {
+        "x": 106.5266,
+        "y": -4.1008,
+        "z": -37.864
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.37749267,
+        "y": 2.58745933,
+        "z": 1.56112075
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "CCCCCCFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34862,
+      "ParentId": 26096,
+      "Position": {
+        "x": 106.5266,
+        "y": -2.0018,
+        "z": -42.0685
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 1.77071643,
+        "y": -7.58195829,
+        "z": 1.56112087
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "CCCCCCFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28886,
+      "ParentId": 26096,
+      "Position": {
+        "x": 56.7142,
+        "y": -7.6475,
+        "z": -42.8293
+      },
+      "Rotation": {
+        "x": 304.0159,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 8.54309,
+        "y": 8.219578,
+        "z": -0.166716933
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25074,
+      "ParentId": 26096,
+      "Position": {
+        "x": 55.7582,
+        "y": -5.1191,
+        "z": -47.0247
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.56506038,
+        "y": 8.652271,
+        "z": 9.55776
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27276,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.4036,
+        "y": -1.9229,
+        "z": -39.6241
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 1.92854488,
+        "y": -14.5900869,
+        "z": 0.2678872
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24918,
+      "ParentId": 26096,
+      "Position": {
+        "x": 43.6926,
+        "y": -4.8093,
+        "z": -35.5713
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 11.4466944,
+        "y": 9.52862549,
+        "z": -6.499
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27970,
+      "ParentId": 26096,
+      "Position": {
+        "x": 55.6338,
+        "y": -2.6954,
+        "z": -43.1805
+      },
+      "Rotation": {
+        "x": 71.9210358,
+        "y": 90.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 9.976879,
+        "y": 8.791346,
+        "z": -0.1594047
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29690,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.2848,
+        "y": -5.255642,
+        "z": -42.0089
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 45.1550064,
+        "y": 5.31579828,
+        "z": -0.166716874
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "414141FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25388,
+      "ParentId": 26096,
+      "Position": {
+        "x": 62.8014,
+        "y": -5.255642,
+        "z": -36.95287
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 4.188296,
+        "y": 5.060301,
+        "z": 0.166716874
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "414141FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25452,
+      "ParentId": 26096,
+      "Position": {
+        "x": 62.0387,
+        "y": -5.255642,
+        "z": -34.1398
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 135.387589,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.29208541,
+        "y": 1.46758425,
+        "z": -0.166716859
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "414141FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34990,
+      "ParentId": 26096,
+      "Position": {
+        "x": 63.6175,
+        "y": -5.255642,
+        "z": -33.8313
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.55582952,
+        "y": 2.03957748,
+        "z": 0.166716874
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "414141FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25384,
+      "ParentId": 26096,
+      "Position": {
+        "x": 55.9461,
+        "y": -7.2515,
+        "z": -36.9664
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 9.183036,
+        "y": 4.924242,
+        "z": -3.70849752
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25760,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.4891968,
+        "y": -8.06,
+        "z": -38.704
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": -5.46415067E-05,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.215438545,
+        "y": 2.58745933,
+        "z": 0.289987862
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "414141FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25664,
+      "ParentId": 26096,
+      "Position": {
+        "x": 51.4109,
+        "y": -8.06,
+        "z": -38.704
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": -5.46415067E-05,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.463679075,
+        "y": 2.58745933,
+        "z": 0.289987862
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "414141FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31272,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.5125,
+        "y": -6.7078,
+        "z": -38.704
+      },
+      "Rotation": {
+        "x": -2.41484076E-06,
+        "y": -4.588189E-05,
+        "z": 89.99999
+      },
+      "Scale": {
+        "x": 0.277025223,
+        "y": -2.26045465,
+        "z": 0.2899879
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "414141FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28418,
+      "ParentId": 26096,
+      "Position": {
+        "x": 53.8865,
+        "y": -3.9772,
+        "z": -36.52824
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 1.995794,
+        "y": 5.02008438,
+        "z": -4.58481026
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25508,
+      "ParentId": 26096,
+      "Position": {
+        "x": 54.95117,
+        "y": -6.2125,
+        "z": -33.722
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -11.1727467,
+        "y": 6.723097,
+        "z": -2.80043936
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31072,
+      "ParentId": 26096,
+      "Position": {
+        "x": 57.3293,
+        "y": -2.0623,
+        "z": -36.968
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -6.416371,
+        "y": 2.21141052,
+        "z": 3.70537758
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31502,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.37,
+        "y": -5.2859,
+        "z": -36.55314
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.241749,
+        "y": 2.585508,
+        "z": 4.53501463
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23500,
+      "ParentId": 26096,
+      "Position": {
+        "x": 61.5205078,
+        "y": -3.4817,
+        "z": -33.4636765
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 135.387589,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.86821485,
+        "y": 3.64841676,
+        "z": -0.9767927
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33098,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.336,
+        "y": -8.001,
+        "z": -35.1442528
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 5.008956E-06,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.1679,
+        "y": 1.1679,
+        "z": 0.120504387
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "225287FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29202,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.756,
+        "y": -8.001,
+        "z": -35.102
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 1.27078,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32126,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.925,
+        "y": -8.001,
+        "z": -35.102
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 1.27078,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34896,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.34,
+        "y": -8.5856,
+        "z": -35.102
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 1.26765859,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26626,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.085,
+        "y": -7.214,
+        "z": -35.1227646
+      },
+      "Rotation": {
+        "x": -5.0089584E-06,
+        "y": -7.12444264E-13,
+        "z": 40.3168526
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32678,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.34,
+        "y": -7.4165,
+        "z": -35.102
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 1.26765859,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27660,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.3039856,
+        "y": -3.6439,
+        "z": -35.4535179
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 89.99982,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -4.5624,
+        "y": 1.16926181,
+        "z": 0.0124263512
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "00000063",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28748,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.7289,
+        "y": -4.9133,
+        "z": -35.4535179
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 89.9998245,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -4.5624,
+        "y": 1.4874,
+        "z": -0.976299942
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31078,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.7289,
+        "y": -2.34,
+        "z": -35.4535179
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 89.9998245,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -4.5624,
+        "y": 1.54519022,
+        "z": -0.976299942
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33534,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.6402054,
+        "y": -3.4804,
+        "z": -38.0101128
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 89.9998245,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.9778247
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31666,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.70021,
+        "y": -3.4804,
+        "z": -38.0101128
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 89.9998245,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.881618142,
+        "y": 4.192296,
+        "z": -1.02412665
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34252,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.64169,
+        "y": -3.4804,
+        "z": -32.8901176
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 89.9998245,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.9778247
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32706,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.70499,
+        "y": -3.4804,
+        "z": -32.8901176
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 89.9998245,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.881618142,
+        "y": 4.192296,
+        "z": -1.02412665
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23920,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.5842,
+        "y": -3.471,
+        "z": -35.2442131
+      },
+      "Rotation": {
+        "x": 3.41509462E-06,
+        "y": 269.999878,
+        "z": 90.00005
+      },
+      "Scale": {
+        "x": 0.322247535,
+        "y": 2.480049,
+        "z": 0.322247565
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "128901FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25022,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.7691956,
+        "y": -3.7,
+        "z": -35.2442131
+      },
+      "Rotation": {
+        "x": 3.41509462E-06,
+        "y": 269.999878,
+        "z": 90.00005
+      },
+      "Scale": {
+        "x": 0.191224948,
+        "y": 2.48004866,
+        "z": 0.191224977
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "26D9CFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29544,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.7051,
+        "y": -3.4804,
+        "z": -35.0009956
+      },
+      "Rotation": {
+        "x": -1.20739571E-06,
+        "y": 269.999817,
+        "z": 3.62227343E-06
+      },
+      "Scale": {
+        "x": -5.10347748,
+        "y": 4.192296,
+        "z": -0.5119974
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31526,
+      "ParentId": 26096,
+      "Position": {
+        "x": 65.5152,
+        "y": -3.816,
+        "z": -35.2442131
+      },
+      "Rotation": {
+        "x": 3.41509462E-06,
+        "y": 269.999878,
+        "z": 90.00005
+      },
+      "Scale": {
+        "x": 0.2643106,
+        "y": 2.48004866,
+        "z": 0.264310628
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "930E0BFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26046,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.79,
+        "y": -6.601,
+        "z": -35.1227646
+      },
+      "Rotation": {
+        "x": -5.0089584E-06,
+        "y": -9.159997E-13,
+        "z": 10.3169031
+      },
+      "Scale": {
+        "x": 0.0721319,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31642,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.7724,
+        "y": -8.779242,
+        "z": -35.1227646
+      },
+      "Rotation": {
+        "x": -5.00896067E-06,
+        "y": -2.23911037E-12,
+        "z": 235.316925
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33226,
+      "ParentId": 26096,
+      "Position": {
+        "x": 51.216,
+        "y": -9.295,
+        "z": -35.1227646
+      },
+      "Rotation": {
+        "x": -5.00895976E-06,
+        "y": -5.088888E-13,
+        "z": 205.316971
+      },
+      "Scale": {
+        "x": 0.0721319,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32734,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.834,
+        "y": -8.155,
+        "z": -35.1227646
+      },
+      "Rotation": {
+        "x": -5.008961E-06,
+        "y": -2.03555488E-12,
+        "z": 130.316986
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26500,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.2210045,
+        "y": -8.449993,
+        "z": -35.1227646
+      },
+      "Rotation": {
+        "x": -5.00896067E-06,
+        "y": -1.22133293E-12,
+        "z": 100.317039
+      },
+      "Scale": {
+        "x": 0.0721319,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31196,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.914547,
+        "y": -7.877278,
+        "z": -35.1227646
+      },
+      "Rotation": {
+        "x": -5.008962E-06,
+        "y": -1.8319994E-12,
+        "z": 295.317017
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24396,
+      "ParentId": 26096,
+      "Position": {
+        "x": 51.583,
+        "y": -7.751,
+        "z": -35.1227646
+      },
+      "Rotation": {
+        "x": -5.00896431E-06,
+        "y": -4.27466569E-12,
+        "z": 265.317078
+      },
+      "Scale": {
+        "x": 0.0721319,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27918,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297,
+        "y": -3.4804,
+        "z": -38.5885
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26170,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297,
+        "y": -3.4804,
+        "z": -38.5252
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26142,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.297,
+        "y": -3.4804,
+        "z": -38.5885
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29010,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.297,
+        "y": -3.4804,
+        "z": -38.5252
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35312,
+      "ParentId": 26096,
+      "Position": {
+        "x": 86.2615,
+        "y": -3.6439,
+        "z": -38.9262123
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": -5.008956E-06,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -39.1741638,
+        "y": 1.16926181,
+        "z": 0.0124263428
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "00000063",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28532,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.5611,
+        "y": -3.57608366,
+        "z": -45.08479
+      },
+      "Rotation": {
+        "x": 2.3905659E-05,
+        "y": 180.0,
+        "z": 180.0
+      },
+      "Scale": {
+        "x": -44.5762825,
+        "y": 1.16926181,
+        "z": 0.0124263428
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "00000063",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28788,
+      "ParentId": 26096,
+      "Position": {
+        "x": 86.2615,
+        "y": -4.9133,
+        "z": -38.5013
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -39.1741638,
+        "y": 1.4874,
+        "z": -0.9762997
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29178,
+      "ParentId": 26096,
+      "Position": {
+        "x": 86.2615,
+        "y": -2.34,
+        "z": -38.5013
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -39.1741638,
+        "y": 1.54519022,
+        "z": -0.9762997
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26272,
+      "ParentId": 26096,
+      "Position": {
+        "x": 86.2615,
+        "y": -4.9133,
+        "z": -38.5013
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -39.1741638,
+        "y": 1.4874,
+        "z": -0.9762997
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32136,
+      "ParentId": 26096,
+      "Position": {
+        "x": 86.2615,
+        "y": -2.34,
+        "z": -38.5013
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -39.1741638,
+        "y": 1.54519022,
+        "z": -0.9762997
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30138,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.5611,
+        "y": -2.30668354,
+        "z": -45.5097
+      },
+      "Rotation": {
+        "x": 2.3905659E-05,
+        "y": 180.0,
+        "z": 180.0
+      },
+      "Scale": {
+        "x": -44.5762825,
+        "y": 1.4874,
+        "z": -0.9762997
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28388,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.5611,
+        "y": -4.879984,
+        "z": -45.5097
+      },
+      "Rotation": {
+        "x": 2.3905659E-05,
+        "y": 180.0,
+        "z": 180.0
+      },
+      "Scale": {
+        "x": -44.5762825,
+        "y": 1.54519022,
+        "z": -0.9762997
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25478,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.297,
+        "y": -3.4804,
+        "z": -38.5885
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25932,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.297,
+        "y": -3.4804,
+        "z": -38.5252
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23780,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.297,
+        "y": -3.4804,
+        "z": -38.5885
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27638,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.297,
+        "y": -3.4804,
+        "z": -38.5252
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34350,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.297,
+        "y": -3.4804,
+        "z": -38.5885
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30692,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.297,
+        "y": -3.4804,
+        "z": -38.5252
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27862,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.297,
+        "y": -3.4804,
+        "z": -38.5885
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23766,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.297,
+        "y": -3.4804,
+        "z": -38.5252
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "CCCCCCFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28284,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.297,
+        "y": -3.4804,
+        "z": -38.6045
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -1.00491011
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31562,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.297,
+        "y": -3.4804,
+        "z": -38.5394
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.05249465
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27498,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.29707,
+        "y": -3.4804,
+        "z": -45.4394646
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27770,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.29707,
+        "y": -3.4804,
+        "z": -45.5027657
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29768,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.29707,
+        "y": -3.4804,
+        "z": -45.4394646
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32936,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.29707,
+        "y": -3.4804,
+        "z": -45.5027657
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31144,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.29707,
+        "y": -3.4804,
+        "z": -45.43947
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25324,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.29707,
+        "y": -3.4804,
+        "z": -45.50277
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24108,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.29707,
+        "y": -3.4804,
+        "z": -45.43947
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23742,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.29707,
+        "y": -3.4804,
+        "z": -45.50277
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24988,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.29707,
+        "y": -3.4804,
+        "z": -45.4394722
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26388,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.29707,
+        "y": -3.4804,
+        "z": -45.5027733
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29258,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.29707,
+        "y": -3.4804,
+        "z": -45.439476
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23884,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.29707,
+        "y": -3.4804,
+        "z": -45.5027771
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32470,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297073,
+        "y": -3.4804,
+        "z": -45.439476
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29574,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297073,
+        "y": -3.4804,
+        "z": -45.5027771
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33338,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.96707,
+        "y": -3.4804,
+        "z": -45.4394646
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.711863756,
+        "y": 3.56245422,
+        "z": -0.97782445
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28492,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.96707,
+        "y": -3.4804,
+        "z": -45.5027657
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.000015,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.8816179,
+        "y": 4.192296,
+        "z": -1.02412641
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "350:350:350:0.99999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28622,
+      "ParentId": 26096,
+      "Position": {
+        "x": 58.11876,
+        "y": -3.6033,
+        "z": -46.2412338
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 292.619873
+      },
+      "Scale": {
+        "x": 5.79551172,
+        "y": 0.127720058,
+        "z": -0.0353349224
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25342,
+      "ParentId": 26096,
+      "Position": {
+        "x": 56.5377579,
+        "y": -5.8924,
+        "z": -46.2412338
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 247.380127
+      },
+      "Scale": {
+        "x": 6.62194872,
+        "y": 0.127720058,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24708,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.7640533,
+        "y": -6.72,
+        "z": -46.7263336
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 109.3467
+      },
+      "Scale": {
+        "x": 6.124262,
+        "y": 0.127720028,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28964,
+      "ParentId": 26096,
+      "Position": {
+        "x": 51.7740555,
+        "y": -8.19,
+        "z": -46.2412338
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 247.380127
+      },
+      "Scale": {
+        "x": 6.62195,
+        "y": 0.127720028,
+        "z": -0.0353349075
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35326,
+      "ParentId": 26096,
+      "Position": {
+        "x": 53.58326,
+        "y": -5.4068,
+        "z": -46.2412338
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 335.4321
+      },
+      "Scale": {
+        "x": 5.93724251,
+        "y": 0.127720058,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29402,
+      "ParentId": 26096,
+      "Position": {
+        "x": 47.924057,
+        "y": -9.18,
+        "z": -46.7263336
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 53.5350151
+      },
+      "Scale": {
+        "x": 6.12426662,
+        "y": 0.1277201,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31290,
+      "ParentId": 26096,
+      "Position": {
+        "x": 46.47406,
+        "y": -6.21,
+        "z": -46.7263336
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 308.489471
+      },
+      "Scale": {
+        "x": 6.124263,
+        "y": 0.127720058,
+        "z": -0.03533491
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30850,
+      "ParentId": 26096,
+      "Position": {
+        "x": 43.1135559,
+        "y": -8.5841,
+        "z": -46.7263336
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 188.171234
+      },
+      "Scale": {
+        "x": 9.50363,
+        "y": 0.127720013,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32304,
+      "ParentId": 26096,
+      "Position": {
+        "x": 42.06935,
+        "y": -6.53,
+        "z": -46.7263336
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 248.64209
+      },
+      "Scale": {
+        "x": 5.078171,
+        "y": 0.127720073,
+        "z": -0.0353349224
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28516,
+      "ParentId": 26096,
+      "Position": {
+        "x": 40.0140533,
+        "y": -5.12,
+        "z": -46.7263336
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 323.991669
+      },
+      "Scale": {
+        "x": 5.078171,
+        "y": 0.127720073,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31134,
+      "ParentId": 26096,
+      "Position": {
+        "x": 46.7496567,
+        "y": -5.1044,
+        "z": -38.8326645
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 250.65329
+      },
+      "Scale": {
+        "x": 3.04614758,
+        "y": 0.127720028,
+        "z": -0.0353349037
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27820,
+      "ParentId": 26096,
+      "Position": {
+        "x": 46.8750534,
+        "y": -6.7889,
+        "z": -38.8326645
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 145.130249
+      },
+      "Scale": {
+        "x": 9.586016,
+        "y": 0.127720013,
+        "z": -0.0353349037
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31892,
+      "ParentId": 26096,
+      "Position": {
+        "x": 41.0838623,
+        "y": -6.6023,
+        "z": -38.8326645
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 216.8699
+      },
+      "Scale": {
+        "x": 7.41577148,
+        "y": 0.127720058,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34980,
+      "ParentId": 26096,
+      "Position": {
+        "x": 42.36006,
+        "y": -5.5724,
+        "z": -38.8326645
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 284.091553
+      },
+      "Scale": {
+        "x": 3.44508123,
+        "y": 0.127720058,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27382,
+      "ParentId": 26096,
+      "Position": {
+        "x": 38.5211639,
+        "y": -8.105,
+        "z": -38.8326645
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 307.276245
+      },
+      "Scale": {
+        "x": 5.486099,
+        "y": 0.127720058,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26570,
+      "ParentId": 26096,
+      "Position": {
+        "x": 52.33426,
+        "y": -7.0353,
+        "z": -38.8326645
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 219.734085
+      },
+      "Scale": {
+        "x": 7.00257349,
+        "y": 0.127720058,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24190,
+      "ParentId": 26096,
+      "Position": {
+        "x": 47.0951538,
+        "y": -9.0226,
+        "z": -38.8326645
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 286.0789
+      },
+      "Scale": {
+        "x": 6.28855467,
+        "y": 0.127720073,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28482,
+      "ParentId": 26096,
+      "Position": {
+        "x": 53.2935562,
+        "y": -4.93,
+        "z": -38.8326645
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 120.398109
+      },
+      "Scale": {
+        "x": 4.56376076,
+        "y": 0.127720073,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24432,
+      "ParentId": 26096,
+      "Position": {
+        "x": 56.17486,
+        "y": -5.1254,
+        "z": -38.8326645
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 55.5592422
+      },
+      "Scale": {
+        "x": 5.63578749,
+        "y": 0.127720073,
+        "z": -0.0353349149
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "0C0C0CFF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27326,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.17876,
+        "y": -3.703,
+        "z": -45.575
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 89.99995
+      },
+      "Scale": {
+        "x": 0.191224918,
+        "y": 22.600481,
+        "z": 0.191224918
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "26D9CFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29188,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.17876,
+        "y": -3.819,
+        "z": -45.321
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 89.99995
+      },
+      "Scale": {
+        "x": 0.2643106,
+        "y": 22.600481,
+        "z": 0.2643106
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "930E0BFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24630,
+      "ParentId": 26096,
+      "Position": {
+        "x": 85.96586,
+        "y": -3.7,
+        "z": -38.461
+      },
+      "Rotation": {
+        "x": -1.55505325E-06,
+        "y": 180.000061,
+        "z": 90.00005
+      },
+      "Scale": {
+        "x": 0.191224918,
+        "y": 19.7951355,
+        "z": 0.191224918
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "26D9CFFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26114,
+      "ParentId": 26096,
+      "Position": {
+        "x": 85.96586,
+        "y": -3.816,
+        "z": -38.7149963
+      },
+      "Rotation": {
+        "x": -1.55505325E-06,
+        "y": 180.000061,
+        "z": 90.00005
+      },
+      "Scale": {
+        "x": 0.2643106,
+        "y": 19.7951355,
+        "z": 0.2643106
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "930E0BFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35268,
+      "ParentId": 26096,
+      "Position": {
+        "x": 85.96586,
+        "y": -3.471,
+        "z": -38.6459961
+      },
+      "Rotation": {
+        "x": -1.55505325E-06,
+        "y": 180.000061,
+        "z": 90.00005
+      },
+      "Scale": {
+        "x": 0.322247535,
+        "y": 19.7951374,
+        "z": 0.322247535
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "128901FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28274,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.1787,
+        "y": -3.474,
+        "z": -45.39
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 89.99995
+      },
+      "Scale": {
+        "x": 0.322247535,
+        "y": 22.6004829,
+        "z": 0.322247535
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "128901FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34518,
+      "ParentId": 26096,
+      "Position": {
+        "x": 82.5559,
+        "y": -2.34932137,
+        "z": -42.977478
+      },
+      "Rotation": {
+        "x": 299.94574,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 43.28364,
+        "y": 0.6239762,
+        "z": 0.2174761
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "1550:1550:1550:0.9999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27152,
+      "ParentId": 26096,
+      "Position": {
+        "x": 82.5559,
+        "y": -2.34932137,
+        "z": -41.0257225
+      },
+      "Rotation": {
+        "x": 299.94574,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 43.28364,
+        "y": 0.6239762,
+        "z": 0.217476085
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "1550:1550:1550:0.9999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24570,
+      "ParentId": 26096,
+      "Position": {
+        "x": 46.4681,
+        "y": -9.293333,
+        "z": -43.3432
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 9.036336,
+        "y": 6.363872,
+        "z": 0.133333042
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "414141FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31394,
+      "ParentId": 26096,
+      "Position": {
+        "x": 48.19315,
+        "y": -9.293333,
+        "z": -42.5385
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 12.4869108,
+        "y": 6.97913027,
+        "z": 0.133333042
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "414141FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26432,
+      "ParentId": 26096,
+      "Position": {
+        "x": 57.0104,
+        "y": -7.4399,
+        "z": -42.5386
+      },
+      "Rotation": {
+        "x": 304.0159,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 7.16105032,
+        "y": 6.97976446,
+        "z": -0.168734223
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "414141FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33042,
+      "ParentId": 26096,
+      "Position": {
+        "x": 46.3876,
+        "y": -9.294068,
+        "z": -41.6503
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 17.2106781,
+        "y": 13.3224888,
+        "z": 2.244664
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "CCCCCCFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23870,
+      "ParentId": 26096,
+      "Position": {
+        "x": 51.343,
+        "y": -7.379,
+        "z": -36.043
+      },
+      "Rotation": {
+        "x": -3.41509476E-05,
+        "y": 90.0001755,
+        "z": 130.317261
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29160,
+      "ParentId": 26096,
+      "Position": {
+        "x": 51.3430023,
+        "y": -7.67083,
+        "z": -35.45501
+      },
+      "Rotation": {
+        "x": -4.6103778E-05,
+        "y": 90.00015,
+        "z": 100.3173
+      },
+      "Scale": {
+        "x": 0.07075329,
+        "y": 0.683393657,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32924,
+      "ParentId": 26096,
+      "Position": {
+        "x": 51.343,
+        "y": -6.821051,
+        "z": -36.27818
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 5.146719
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32034,
+      "ParentId": 26096,
+      "Position": {
+        "x": 51.3033,
+        "y": -9.292999,
+        "z": -35.761
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 352.2864,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0721319,
+        "y": 1.30484641,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34722,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.416996,
+        "y": -8.9708,
+        "z": -36.3144
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 309.73407
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 1.32773852,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24290,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.417,
+        "y": -8.48232,
+        "z": -35.47496
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 280.880676
+      },
+      "Scale": {
+        "x": 0.07089012,
+        "y": 0.7312614,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33542,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.5826,
+        "y": -6.5793,
+        "z": -36.376
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 205.3171,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.102725051,
+        "y": 1.239472,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29752,
+      "ParentId": 26096,
+      "Position": {
+        "x": 49.817,
+        "y": -6.5793,
+        "z": -35.479
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 175.31723,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0721319,
+        "y": 0.733719349,
+        "z": 0.1315287
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "252:852:1224:0.999999",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29598,
+      "ParentId": 26096,
+      "Position": {
+        "x": 58.44,
+        "y": -3.95949984,
+        "z": -36.88
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 139.1009,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -5.41051626,
+        "y": 1.70489192,
+        "z": -1.10894012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "757575FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33316,
+      "ParentId": 26096,
+      "Position": {
+        "x": 58.4422722,
+        "y": -3.9595,
+        "z": -36.88266
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 319.1009,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -4.570615,
+        "y": 1.25280571,
+        "z": 0.0737832338
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "800:800:800:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25334,
+      "ParentId": 26096,
+      "Position": {
+        "x": 58.3478,
+        "y": -3.8973,
+        "z": -36.9304
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 4.231717,
+        "y": 1.96638465,
+        "z": -3.63667536
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "75757579",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35006,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.4036,
+        "y": -3.1389,
+        "z": -45.9529
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 4.360633,
+        "y": -1.93242872,
+        "z": 0.2678872
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "C8C8C8FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28348,
+      "ParentId": 26096,
+      "Position": {
+        "x": 145.2551,
+        "y": -3.6285,
+        "z": -18.0099
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.368343,
+        "y": 6.90283155,
+        "z": 2.1122663
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "222222FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26036,
+      "ParentId": 26096,
+      "Position": {
+        "x": 83.0753,
+        "y": -1.8045,
+        "z": -39.1526
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.2836688,
+        "y": -13.4140005,
+        "z": -45.5137672
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "CCCCCCFF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24070,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.297,
+        "y": -4.43989,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474226,
+        "y": 1.63478315,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26198,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.297,
+        "y": -3.59719,
+        "z": -40.05945
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 2.18043756,
+        "z": -0.5319994
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34306,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.297,
+        "y": -4.438,
+        "z": -40.1293
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 1.63882673,
+        "z": -2.10397935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34976,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.297,
+        "y": -5.256,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.245392591,
+        "y": -0.245392591,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29910,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.297,
+        "y": -3.6178,
+        "z": -40.0523
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.1384742,
+        "y": 2.177471,
+        "z": -0.565968037
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35146,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.297,
+        "y": -4.8119,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.187951073,
+        "y": 0.8907933,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26264,
+      "ParentId": 26096,
+      "Position": {
+        "x": 66.29707,
+        "y": -4.36682,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.133271158,
+        "y": -0.132292539,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33558,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.297,
+        "y": -4.43989,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474226,
+        "y": 1.63478315,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29998,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.297,
+        "y": -3.59719,
+        "z": -40.05945
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 2.18043756,
+        "z": -0.5319994
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27144,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.297,
+        "y": -4.438,
+        "z": -40.1293
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 1.63882673,
+        "z": -2.10397935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23478,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.297,
+        "y": -5.256,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.245392591,
+        "y": -0.245392591,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24910,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.297,
+        "y": -3.6178,
+        "z": -40.0523
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.1384742,
+        "y": 2.177471,
+        "z": -0.565968037
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33752,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.297,
+        "y": -4.8119,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.187951073,
+        "y": 0.8907933,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25640,
+      "ParentId": 26096,
+      "Position": {
+        "x": 78.29707,
+        "y": -4.36682,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.133271158,
+        "y": -0.132292539,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28014,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.297,
+        "y": -4.43989,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474226,
+        "y": 1.63478315,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26884,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.297,
+        "y": -3.59719,
+        "z": -40.05945
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 2.18043756,
+        "z": -0.5319994
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31530,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.297,
+        "y": -4.438,
+        "z": -40.1293
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 1.63882673,
+        "z": -2.10397935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34858,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.297,
+        "y": -5.256,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.245392591,
+        "y": -0.245392591,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31794,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.297,
+        "y": -3.6178,
+        "z": -40.0523
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.1384742,
+        "y": 2.177471,
+        "z": -0.565968037
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32068,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.297,
+        "y": -4.8119,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.187951073,
+        "y": 0.8907933,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32102,
+      "ParentId": 26096,
+      "Position": {
+        "x": 90.29707,
+        "y": -4.36682,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.133271158,
+        "y": -0.132292539,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24172,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297,
+        "y": -4.43989,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474226,
+        "y": 1.63478315,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29820,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297,
+        "y": -3.59719,
+        "z": -40.05945
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 2.18043756,
+        "z": -0.5319994
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35246,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297,
+        "y": -4.438,
+        "z": -40.1293
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 1.63882673,
+        "z": -2.10397935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24226,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297,
+        "y": -5.256,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.245392591,
+        "y": -0.245392591,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24504,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297,
+        "y": -3.6178,
+        "z": -40.0523
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.1384742,
+        "y": 2.177471,
+        "z": -0.565968037
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25234,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297,
+        "y": -4.8119,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.187951073,
+        "y": 0.8907933,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27134,
+      "ParentId": 26096,
+      "Position": {
+        "x": 102.297073,
+        "y": -4.36682,
+        "z": -40.1270981
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.133271158,
+        "y": -0.132292539,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27318,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.297,
+        "y": -4.43989,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474226,
+        "y": 1.63478315,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 29958,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.297,
+        "y": -3.59719,
+        "z": -43.96855
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.0850748941,
+        "y": 2.18043733,
+        "z": -0.53199935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23484,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.297,
+        "y": -4.438,
+        "z": -43.8987
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 1.63882673,
+        "z": -2.10397935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32990,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.297,
+        "y": -5.256,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.245392621,
+        "y": -0.245392591,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23514,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.297,
+        "y": -3.6178,
+        "z": -43.9757
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474137,
+        "y": 2.177471,
+        "z": -0.565968
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23572,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.297,
+        "y": -4.8119,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.187951073,
+        "y": 0.8907933,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35140,
+      "ParentId": 26096,
+      "Position": {
+        "x": 96.29692,
+        "y": -4.36682,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.133271173,
+        "y": -0.132292539,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30370,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.297,
+        "y": -4.43989,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474226,
+        "y": 1.63478315,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34326,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.297,
+        "y": -3.59719,
+        "z": -43.96855
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.0850748941,
+        "y": 2.18043733,
+        "z": -0.53199935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27552,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.297,
+        "y": -4.438,
+        "z": -43.8987
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 1.63882673,
+        "z": -2.10397935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28666,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.297,
+        "y": -5.256,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.245392621,
+        "y": -0.245392591,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28600,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.297,
+        "y": -3.6178,
+        "z": -43.9757
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474137,
+        "y": 2.177471,
+        "z": -0.565968
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 34904,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.297,
+        "y": -4.8119,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.187951073,
+        "y": 0.8907933,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30660,
+      "ParentId": 26096,
+      "Position": {
+        "x": 84.29692,
+        "y": -4.36682,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.133271173,
+        "y": -0.132292539,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25250,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.297,
+        "y": -4.43989,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474226,
+        "y": 1.63478315,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26926,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.297,
+        "y": -3.59719,
+        "z": -43.96855
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.0850748941,
+        "y": 2.18043733,
+        "z": -0.53199935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27016,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.297,
+        "y": -4.438,
+        "z": -43.8987
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 1.63882673,
+        "z": -2.10397935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33950,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.297,
+        "y": -5.256,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.245392621,
+        "y": -0.245392591,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 35296,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.297,
+        "y": -3.6178,
+        "z": -43.9757
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474137,
+        "y": 2.177471,
+        "z": -0.565968
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": -15772,
+      "ParentId": 26096,
+      "Position": {
+        "x": 86.7857,
+        "y": -3.4804,
+        "z": -38.29154
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 42.1532135,
+        "y": 7.19839668,
+        "z": -5.70307636
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": -15780,
+      "ParentId": 26096,
+      "Position": {
+        "x": 85.9668,
+        "y": -4.614592,
+        "z": -38.58304
+      },
+      "Rotation": {
+        "x": 22.7975273,
+        "y": 5.433416E-06,
+        "z": 2.10531675E-06
+      },
+      "Scale": {
+        "x": 40.09008,
+        "y": -1.50549626,
+        "z": 1.47316551
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "333333FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": -15764,
+      "ParentId": 26096,
+      "Position": {
+        "x": 85.9778,
+        "y": -2.625408,
+        "z": -38.58304
+      },
+      "Rotation": {
+        "x": 337.202484,
+        "y": 5.433416E-06,
+        "z": -2.10531675E-06
+      },
+      "Scale": {
+        "x": 40.070034,
+        "y": -1.50549626,
+        "z": 1.47316551
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "333333FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31976,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.297,
+        "y": -4.8119,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.187951073,
+        "y": 0.8907933,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30192,
+      "ParentId": 26096,
+      "Position": {
+        "x": 72.29692,
+        "y": -4.36682,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.133271173,
+        "y": -0.132292539,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31350,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.9670563,
+        "y": -4.43989,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474226,
+        "y": 1.63478315,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 30334,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.9670563,
+        "y": -3.59719,
+        "z": -43.96855
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.0850748941,
+        "y": 2.18043733,
+        "z": -0.53199935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 33248,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.9670563,
+        "y": -4.438,
+        "z": -43.8987
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.08507492,
+        "y": 1.63882673,
+        "z": -2.10397935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "700:700:700:0.9999",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28922,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.9670563,
+        "y": -5.256,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.245392621,
+        "y": -0.245392591,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25144,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.9670563,
+        "y": -3.6178,
+        "z": -43.9757
+      },
+      "Rotation": {
+        "x": 75.19257,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.138474137,
+        "y": 2.177471,
+        "z": -0.565968
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25976,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.9670563,
+        "y": -4.8119,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.187951073,
+        "y": 0.8907933,
+        "z": -2.09977269
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 28810,
+      "ParentId": 26096,
+      "Position": {
+        "x": 60.9669762,
+        "y": -4.36682,
+        "z": -43.9009
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 315.3876
+      },
+      "Scale": {
+        "x": -0.133271173,
+        "y": -0.132292539,
+        "z": -2.09977221
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 27604,
+      "ParentId": 26096,
+      "Position": {
+        "x": 120.50145,
+        "y": 0.428142071,
+        "z": -50.56
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.84596908,
+        "y": 15.0154285,
+        "z": 2.11205459
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31208,
+      "ParentId": 26096,
+      "Position": {
+        "x": 110.50145,
+        "y": 0.428142071,
+        "z": -50.56
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.84596908,
+        "y": 15.0154285,
+        "z": 2.11205459
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 24860,
+      "ParentId": 26096,
+      "Position": {
+        "x": 133.17,
+        "y": 0.428142071,
+        "z": -33.64129
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.84596908,
+        "y": 15.0154285,
+        "z": 2.112055
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 25908,
+      "ParentId": 26096,
+      "Position": {
+        "x": 121.72,
+        "y": 0.428142071,
+        "z": -33.64129
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.84596908,
+        "y": 15.0154285,
+        "z": 2.112055
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32856,
+      "ParentId": 26096,
+      "Position": {
+        "x": 110.50145,
+        "y": 0.428142071,
+        "z": -33.64129
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.84596908,
+        "y": 15.0154285,
+        "z": 2.112055
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 32328,
+      "ParentId": 26096,
+      "Position": {
+        "x": 133.17,
+        "y": -0.5825,
+        "z": -50.56
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.84596908,
+        "y": 12.9955835,
+        "z": 2.11205459
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 31572,
+      "ParentId": 26096,
+      "Position": {
+        "x": 139.56,
+        "y": 0.428142071,
+        "z": -42.03
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.84596908,
+        "y": 15.0154285,
+        "z": 2.112055
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 26946,
+      "ParentId": 26096,
+      "Position": {
+        "x": 107.246,
+        "y": -1.8014,
+        "z": -46.49999
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.82813931,
+        "y": 19.4750118,
+        "z": 1.583843
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "a",
+      "ObjectId": 23940,
+      "ParentId": 26096,
+      "Position": {
+        "x": 107.5851,
+        "y": -1.8014,
+        "z": -37.49999
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.150526,
+        "y": 19.4750118,
+        "z": 1.583843
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF",
+        "PrimitiveFlags": 3
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 34840,
+      "ParentId": 26096,
+      "Position": {
+        "x": 114.89,
+        "y": 2.04,
+        "z": -41.83
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 8.0,
+        "Range": 2222.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 27032,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.3370056,
+        "y": -7.919,
+        "z": -35.671
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "91E0E0FF",
+        "Intensity": 0.1,
+        "Range": 3.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 27174,
+      "ParentId": 26096,
+      "Position": {
+        "x": 99.36,
+        "y": -3.92,
+        "z": -40.25
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 34954,
+      "ParentId": 26096,
+      "Position": {
+        "x": 99.36,
+        "y": -3.92,
+        "z": -43.9
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 23798,
+      "ParentId": 26096,
+      "Position": {
+        "x": 93.36,
+        "y": -3.92,
+        "z": -40.25
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 34122,
+      "ParentId": 26096,
+      "Position": {
+        "x": 93.36,
+        "y": -3.92,
+        "z": -43.9
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 34642,
+      "ParentId": 26096,
+      "Position": {
+        "x": 87.36,
+        "y": -3.92,
+        "z": -40.25
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 32966,
+      "ParentId": 26096,
+      "Position": {
+        "x": 87.36,
+        "y": -3.92,
+        "z": -43.9
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 34888,
+      "ParentId": 26096,
+      "Position": {
+        "x": 81.36,
+        "y": -3.92,
+        "z": -40.25
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 29198,
+      "ParentId": 26096,
+      "Position": {
+        "x": 81.36,
+        "y": -3.92,
+        "z": -43.9
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 27238,
+      "ParentId": 26096,
+      "Position": {
+        "x": 75.36,
+        "y": -3.92,
+        "z": -40.25
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 35158,
+      "ParentId": 26096,
+      "Position": {
+        "x": 75.36,
+        "y": -3.92,
+        "z": -43.9
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 30006,
+      "ParentId": 26096,
+      "Position": {
+        "x": 69.36,
+        "y": -3.92,
+        "z": -40.25
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 23456,
+      "ParentId": 26096,
+      "Position": {
+        "x": 69.36,
+        "y": -3.92,
+        "z": -43.9
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 33362,
+      "ParentId": 26096,
+      "Position": {
+        "x": 63.36,
+        "y": -3.92,
+        "z": -40.25
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 28096,
+      "ParentId": 26096,
+      "Position": {
+        "x": 63.36,
+        "y": -3.92,
+        "z": -43.9
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 24026,
+      "ParentId": 26096,
+      "Position": {
+        "x": 104.328,
+        "y": -3.92,
+        "z": -40.25
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 34422,
+      "ParentId": 26096,
+      "Position": {
+        "x": 104.328,
+        "y": -3.92,
+        "z": -43.9
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 24976,
+      "ParentId": 26096,
+      "Position": {
+        "x": 57.02,
+        "y": -4.23,
+        "z": -42.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 25794,
+      "ParentId": 26096,
+      "Position": {
+        "x": 44.71,
+        "y": -6.63,
+        "z": -42.72
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 0.8,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "l",
+      "ObjectId": 29622,
+      "ParentId": 26096,
+      "Position": {
+        "x": 132.89,
+        "y": 2.04,
+        "z": -41.83
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 8.0,
+        "Range": 2222.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "p",
+      "ObjectId": 23630,
+      "ParentId": 26096,
+      "Position": {
+        "x": 50.337,
+        "y": -8.001,
+        "z": -35.224
+      },
+      "Rotation": {
+        "x": 29.99995,
+        "y": 270.0002,
+        "z": 0.00010154277
+      },
+      "Scale": {
+        "x": 1.2169416,
+        "y": 1.2169416,
+        "z": 1.2169416
+      },
+      "BlockType": 3,
+      "Properties": {
+        "ItemType": 47,
+        "CustomItem": "",
+        "Attachments": [],
+        "Chance": 100.0,
+        "Uses": 1
+      }
+    }
+  ]
+}

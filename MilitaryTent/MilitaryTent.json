@@ -1,0 +1,4199 @@
+{
+  "RootObjectId": 634306,
+  "Blocks": [
+    {
+      "Name": "Cube (11)",
+      "ObjectId": 636452,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.68723,
+        "y": 0.509175,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.219000116,
+        "y": 0.219000071,
+        "z": 1.01835012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (15)",
+      "ObjectId": 628296,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 3.68722987,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000012,
+        "y": 0.219000012,
+        "z": 2.0367
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (16)",
+      "ObjectId": 602372,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.19323349,
+        "y": 1.843616,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 60.0000153,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000056,
+        "y": 0.219000071,
+        "z": 2.03670025
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (12)",
+      "ObjectId": 587178,
+      "ParentId": 634306,
+      "Position": {
+        "x": 1.843615,
+        "y": 3.19323516,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 330.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.2190001,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (17)",
+      "ObjectId": 634018,
+      "ParentId": 634306,
+      "Position": {
+        "x": -1.8436141,
+        "y": 3.19323516,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 30.0000076,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000071,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (13)",
+      "ObjectId": 612770,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.193235,
+        "y": 1.84361577,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 300.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000161,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (20)",
+      "ObjectId": 594732,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.68723,
+        "y": 0.5037,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.219000012,
+        "y": 0.219000071,
+        "z": 1.0074
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (11)",
+      "ObjectId": 574466,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.68723,
+        "y": 0.509175,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.219000116,
+        "y": 0.219000071,
+        "z": 1.01835012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (15)",
+      "ObjectId": 580512,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 3.68722987,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000012,
+        "y": 0.219000012,
+        "z": 2.0367
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (16)",
+      "ObjectId": 580098,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.19323349,
+        "y": 1.843616,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 60.0000153,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000056,
+        "y": 0.219000071,
+        "z": 2.03670025
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (12)",
+      "ObjectId": 603012,
+      "ParentId": 634306,
+      "Position": {
+        "x": 1.843615,
+        "y": 3.19323516,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 330.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.2190001,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (17)",
+      "ObjectId": 637594,
+      "ParentId": 634306,
+      "Position": {
+        "x": -1.8436141,
+        "y": 3.19323516,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 30.0000076,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000071,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (13)",
+      "ObjectId": 580610,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.193235,
+        "y": 1.84361577,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 300.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000161,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (20)",
+      "ObjectId": 602674,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.68723,
+        "y": 0.5037,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.219000012,
+        "y": 0.219000071,
+        "z": 1.0074
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (11)",
+      "ObjectId": 571328,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.68723,
+        "y": 0.509175,
+        "z": -1.70089912
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.219000116,
+        "y": 0.219000071,
+        "z": 1.01835012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (15)",
+      "ObjectId": 580360,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 3.68722987,
+        "z": -1.70089912
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000012,
+        "y": 0.219000012,
+        "z": 2.0367
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (16)",
+      "ObjectId": 577966,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.19323349,
+        "y": 1.843616,
+        "z": -1.70089912
+      },
+      "Rotation": {
+        "x": 60.0000153,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000056,
+        "y": 0.219000071,
+        "z": 2.03670025
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (12)",
+      "ObjectId": 575272,
+      "ParentId": 634306,
+      "Position": {
+        "x": 1.843615,
+        "y": 3.19323516,
+        "z": -1.70089912
+      },
+      "Rotation": {
+        "x": 330.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.2190001,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (17)",
+      "ObjectId": 627946,
+      "ParentId": 634306,
+      "Position": {
+        "x": -1.8436141,
+        "y": 3.19323516,
+        "z": -1.70089912
+      },
+      "Rotation": {
+        "x": 30.0000076,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000071,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (13)",
+      "ObjectId": 619320,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.193235,
+        "y": 1.84361577,
+        "z": -1.70089912
+      },
+      "Rotation": {
+        "x": 300.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000161,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (20)",
+      "ObjectId": 572846,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.68723,
+        "y": 0.5037,
+        "z": -1.70089912
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.219000012,
+        "y": 0.219000071,
+        "z": 1.0074
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (11)",
+      "ObjectId": 580908,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.68723,
+        "y": 0.509175,
+        "z": 1.70089912
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.219000116,
+        "y": 0.219000071,
+        "z": 1.01835012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (15)",
+      "ObjectId": 567178,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 3.68722987,
+        "z": 1.70089912
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000012,
+        "y": 0.219000012,
+        "z": 2.0367
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (16)",
+      "ObjectId": 597330,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.19323349,
+        "y": 1.843616,
+        "z": 1.70089912
+      },
+      "Rotation": {
+        "x": 60.0000153,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000056,
+        "y": 0.219000071,
+        "z": 2.03670025
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (12)",
+      "ObjectId": 601848,
+      "ParentId": 634306,
+      "Position": {
+        "x": 1.843615,
+        "y": 3.19323516,
+        "z": 1.70089912
+      },
+      "Rotation": {
+        "x": 330.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.2190001,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (17)",
+      "ObjectId": 599902,
+      "ParentId": 634306,
+      "Position": {
+        "x": -1.8436141,
+        "y": 3.19323516,
+        "z": 1.70089912
+      },
+      "Rotation": {
+        "x": 30.0000076,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000071,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (13)",
+      "ObjectId": 574416,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.193235,
+        "y": 1.84361577,
+        "z": 1.70089912
+      },
+      "Rotation": {
+        "x": 300.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.219000161,
+        "y": 0.219000071,
+        "z": 2.03670073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (20)",
+      "ObjectId": 625088,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.68723,
+        "y": 0.5037,
+        "z": 1.70089912
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.219000012,
+        "y": 0.219000071,
+        "z": 1.0074
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (9)",
+      "ObjectId": 598014,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.68723,
+        "y": 0.5037,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000072,
+        "y": 10.2200022,
+        "z": 1.00740016
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (14)",
+      "ObjectId": 636610,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 3.68722987,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 10.22,
+        "z": 2.0148
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (14)",
+      "ObjectId": 571982,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.19323349,
+        "y": 1.843616,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 60.0000153,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.146000028,
+        "y": 10.2200022,
+        "z": 2.0148
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (9)",
+      "ObjectId": 638224,
+      "ParentId": 634306,
+      "Position": {
+        "x": 1.843615,
+        "y": 3.19323516,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 330.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.146000057,
+        "y": 10.2200022,
+        "z": 2.01480055
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (14)",
+      "ObjectId": 595488,
+      "ParentId": 634306,
+      "Position": {
+        "x": -1.8436141,
+        "y": 3.19323516,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 30.0000076,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.146000028,
+        "y": 10.2200022,
+        "z": 2.01480079
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (9)",
+      "ObjectId": 605922,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.193235,
+        "y": 1.84361577,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 300.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": 0.146000087,
+        "y": 10.2200022,
+        "z": 2.01480079
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (19)",
+      "ObjectId": 638910,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.68723,
+        "y": 0.5037,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 10.2200022,
+        "z": 1.00740016
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (10)",
+      "ObjectId": 587316,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.51900053,
+        "y": 0.146000013,
+        "z": 10.439
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "DCDDCEFF"
+      }
+    },
+    {
+      "Name": "Cube (18)",
+      "ObjectId": 635412,
+      "ParentId": 634306,
+      "Position": {
+        "x": 4.15151,
+        "y": 1.28699,
+        "z": 1.70089912
+      },
+      "Rotation": {
+        "x": 315.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": -0.014600005,
+        "y": -0.0146000031,
+        "z": -3.65000057
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (21)",
+      "ObjectId": 613572,
+      "ParentId": 634306,
+      "Position": {
+        "x": 4.15151,
+        "y": 1.28699,
+        "z": -1.70089912
+      },
+      "Rotation": {
+        "x": 315.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": -0.014600005,
+        "y": -0.0146000031,
+        "z": -3.65000057
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (22)",
+      "ObjectId": 566696,
+      "ParentId": 634306,
+      "Position": {
+        "x": 4.15151,
+        "y": 1.28699,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 315.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": -0.014600005,
+        "y": -0.0146000031,
+        "z": -3.65000057
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (23)",
+      "ObjectId": 578754,
+      "ParentId": 634306,
+      "Position": {
+        "x": 4.15151,
+        "y": 1.28699,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 315.0,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": -0.014600005,
+        "y": -0.0146000031,
+        "z": -3.65000057
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (24)",
+      "ObjectId": 628336,
+      "ParentId": 634306,
+      "Position": {
+        "x": -4.15151,
+        "y": 1.28699,
+        "z": 1.70089912
+      },
+      "Rotation": {
+        "x": 45.0000076,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": -0.0146000013,
+        "y": -0.0146000031,
+        "z": -3.65000057
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (25)",
+      "ObjectId": 585184,
+      "ParentId": 634306,
+      "Position": {
+        "x": -4.15151,
+        "y": 1.28699,
+        "z": -1.70089912
+      },
+      "Rotation": {
+        "x": 45.0000076,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": -0.0146000013,
+        "y": -0.0146000031,
+        "z": -3.65000057
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (26)",
+      "ObjectId": 567182,
+      "ParentId": 634306,
+      "Position": {
+        "x": -4.15151,
+        "y": 1.28699,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 45.0000076,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": -0.0146000013,
+        "y": -0.0146000031,
+        "z": -3.65000057
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (27)",
+      "ObjectId": 610946,
+      "ParentId": 634306,
+      "Position": {
+        "x": -4.15151,
+        "y": 1.28699,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 45.0000076,
+        "y": 270.0,
+        "z": 270.0
+      },
+      "Scale": {
+        "x": -0.0146000013,
+        "y": -0.0146000031,
+        "z": -3.65000057
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "InvisibleBarrier",
+      "ObjectId": 623674,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cube (28)",
+      "ObjectId": 599812,
+      "ParentId": 623674,
+      "Position": {
+        "x": 3.76023,
+        "y": 1.6425,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -10.4755
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (29)",
+      "ObjectId": 616768,
+      "ParentId": 623674,
+      "Position": {
+        "x": 3.76023,
+        "y": 2.3725,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -10.4755
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (30)",
+      "ObjectId": 594010,
+      "ParentId": 623674,
+      "Position": {
+        "x": 3.57700014,
+        "y": 1.6425,
+        "z": 5.21949959
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.438000023,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (33)",
+      "ObjectId": 582662,
+      "ParentId": 623674,
+      "Position": {
+        "x": 3.57700014,
+        "y": 1.6425,
+        "z": -5.21949959
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.438000023,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (32)",
+      "ObjectId": 594822,
+      "ParentId": 623674,
+      "Position": {
+        "x": -3.57700014,
+        "y": 1.6425,
+        "z": 5.21949959
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.438000023,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (36)",
+      "ObjectId": 637498,
+      "ParentId": 623674,
+      "Position": {
+        "x": -3.57700014,
+        "y": 1.6425,
+        "z": -5.21949959
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.438000023,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (38)",
+      "ObjectId": 626674,
+      "ParentId": 623674,
+      "Position": {
+        "x": -3.76023,
+        "y": 1.6425,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -10.4755
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (39)",
+      "ObjectId": 625934,
+      "ParentId": 623674,
+      "Position": {
+        "x": -3.76023,
+        "y": 2.3725,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -10.4755
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (31)",
+      "ObjectId": 573014,
+      "ParentId": 623674,
+      "Position": {
+        "x": 3.35946035,
+        "y": 2.3725,
+        "z": 5.21949959
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.803000033,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (34)",
+      "ObjectId": 622742,
+      "ParentId": 623674,
+      "Position": {
+        "x": 3.35946035,
+        "y": 2.3725,
+        "z": -5.21949959
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.803000033,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (35)",
+      "ObjectId": 573368,
+      "ParentId": 623674,
+      "Position": {
+        "x": -3.35946035,
+        "y": 2.3725,
+        "z": 5.21949959
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.803000033,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (37)",
+      "ObjectId": 611678,
+      "ParentId": 623674,
+      "Position": {
+        "x": -3.35946035,
+        "y": 2.3725,
+        "z": -5.21949959
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -0.803000033,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube",
+      "ObjectId": 607010,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.3360002,
+        "y": 0.438000023,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.555,
+        "y": 0.876000047,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (1)",
+      "ObjectId": 606998,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.3360002,
+        "y": 0.438000023,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.555,
+        "y": 0.876000047,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (2)",
+      "ObjectId": 579490,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 2.482,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.11,
+        "y": 0.73,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (3)",
+      "ObjectId": 631954,
+      "ParentId": 634306,
+      "Position": {
+        "x": 1.35050011,
+        "y": 1.46,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.584000051,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (4)",
+      "ObjectId": 583562,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.8105,
+        "y": 1.46,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.511,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (5)",
+      "ObjectId": 587014,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.17988014,
+        "y": 1.15924013,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 30.0000076
+      },
+      "Scale": {
+        "x": 0.511000037,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (6)",
+      "ObjectId": 585010,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0000038
+      },
+      "Scale": {
+        "x": 0.438000023,
+        "y": 1.97099972,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (7)",
+      "ObjectId": 585792,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 3.02950025,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.65,
+        "y": 0.438000023,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (8)",
+      "ObjectId": 622808,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 3.34705019,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.774,
+        "y": 0.438000023,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (9)",
+      "ObjectId": 636992,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.02867,
+        "y": 2.70976,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 300.0
+      },
+      "Scale": {
+        "x": 0.438000023,
+        "y": 1.97099972,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (10)",
+      "ObjectId": 631640,
+      "ParentId": 634306,
+      "Position": {
+        "x": -1.35050011,
+        "y": 1.46,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.584000051,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (11)",
+      "ObjectId": 628046,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.8105,
+        "y": 1.46,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.511,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (12)",
+      "ObjectId": 620112,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.17988014,
+        "y": 1.15924013,
+        "z": 5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 330.0
+      },
+      "Scale": {
+        "x": 0.511000037,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (13)",
+      "ObjectId": 620220,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.10605,
+        "y": 1.43518007,
+        "z": 5.19759941
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.022,
+        "y": -1.46,
+        "z": -0.0219
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "E0E2BFFF"
+      }
+    },
+    {
+      "Name": "Cube (14)",
+      "ObjectId": 635460,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.10605,
+        "y": 0.70518,
+        "z": 5.19759941
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.0366,
+        "y": -0.0365000032,
+        "z": -0.0365000032
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "ADADADFF"
+      }
+    },
+    {
+      "Name": "Cylinder (1)",
+      "ObjectId": 578730,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.10605,
+        "y": 2.19292,
+        "z": 5.24505043
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": -0.219000071,
+        "y": -0.511000037,
+        "z": -0.219000012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "E0E2BFFF"
+      }
+    },
+    {
+      "Name": "Cube (15)",
+      "ObjectId": 587796,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.10605,
+        "y": 2.1097002,
+        "z": 5.19759941
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.022,
+        "y": -0.146000013,
+        "z": -0.0219
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "E0E2BFFF"
+      }
+    },
+    {
+      "Name": "Cube (16)",
+      "ObjectId": 594212,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.10605,
+        "y": 2.03305,
+        "z": 5.19759941
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.0366,
+        "y": -0.0365000032,
+        "z": -0.0365000032
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "ADADADFF"
+      }
+    },
+    {
+      "Name": "Cube (17)",
+      "ObjectId": 598978,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.3360002,
+        "y": 0.438000023,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.555,
+        "y": 0.876000047,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (18)",
+      "ObjectId": 595772,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.3360002,
+        "y": 0.438000023,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.555,
+        "y": 0.876000047,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (19)",
+      "ObjectId": 583096,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 2.482,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.11,
+        "y": 0.73,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (20)",
+      "ObjectId": 573112,
+      "ParentId": 634306,
+      "Position": {
+        "x": 1.35050011,
+        "y": 1.46,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.584000051,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (21)",
+      "ObjectId": 574158,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.8105,
+        "y": 1.46,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.511,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (22)",
+      "ObjectId": 612898,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.17988014,
+        "y": 1.15924013,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 30.0000076
+      },
+      "Scale": {
+        "x": 0.511000037,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (23)",
+      "ObjectId": 592502,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.02867,
+        "y": 2.70976,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0000038
+      },
+      "Scale": {
+        "x": 0.438000023,
+        "y": 1.97099972,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (24)",
+      "ObjectId": 617476,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 3.02950025,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.65,
+        "y": 0.438000023,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (25)",
+      "ObjectId": 613686,
+      "ParentId": 634306,
+      "Position": {
+        "x": 0.0,
+        "y": 3.34705019,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.774,
+        "y": 0.438000023,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (26)",
+      "ObjectId": 606836,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.02867,
+        "y": 2.70976,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 300.0
+      },
+      "Scale": {
+        "x": 0.438000023,
+        "y": 1.97099972,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (27)",
+      "ObjectId": 625828,
+      "ParentId": 634306,
+      "Position": {
+        "x": -1.35050011,
+        "y": 1.46,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.584000051,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (28)",
+      "ObjectId": 572158,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.8105,
+        "y": 1.46,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.511,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cube (29)",
+      "ObjectId": 621500,
+      "ParentId": 634306,
+      "Position": {
+        "x": -3.17988014,
+        "y": 1.15924013,
+        "z": -5.11000061
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 330.0
+      },
+      "Scale": {
+        "x": 0.511000037,
+        "y": 1.46,
+        "z": 0.146
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FDFFE1FF"
+      }
+    },
+    {
+      "Name": "Cylinder (2)",
+      "ObjectId": 618052,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.10605,
+        "y": 2.19292,
+        "z": -5.19248962
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": -0.07300005,
+        "y": -0.5110001,
+        "z": -0.07300002
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "E0E2BFFF"
+      }
+    },
+    {
+      "Name": "Cube (30)",
+      "ObjectId": 590976,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.10605,
+        "y": 1.43518007,
+        "z": -5.19759941
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.022,
+        "y": -1.46,
+        "z": -0.0219
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "E0E2BFFF"
+      }
+    },
+    {
+      "Name": "Cube (31)",
+      "ObjectId": 635346,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.10605,
+        "y": 0.70518,
+        "z": -5.19759941
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.0366,
+        "y": -0.0365000032,
+        "z": -0.0365000032
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "ADADADFF"
+      }
+    },
+    {
+      "Name": "Cylinder (3)",
+      "ObjectId": 586702,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.10605,
+        "y": 2.19292,
+        "z": -5.24505043
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": -0.219000116,
+        "y": -0.5110001,
+        "z": -0.219000056
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "E0E2BFFF"
+      }
+    },
+    {
+      "Name": "Cube (33)",
+      "ObjectId": 609646,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.10605,
+        "y": 2.03305,
+        "z": -5.19759941
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.0366,
+        "y": -0.0365000032,
+        "z": -0.0365000032
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "ADADADFF"
+      }
+    },
+    {
+      "Name": "Cube (32)",
+      "ObjectId": 622432,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.10605,
+        "y": 2.1097002,
+        "z": -5.19759941
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -1.022,
+        "y": -0.146000013,
+        "z": -0.0219
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "E0E2BFFF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 577424,
+      "ParentId": 634306,
+      "Position": {
+        "x": 2.10605,
+        "y": 2.19292,
+        "z": 5.19248962
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": -0.07300003,
+        "y": -0.511000037,
+        "z": -0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "E0E2BFFF"
+      }
+    },
+    {
+      "Name": "Box",
+      "ObjectId": 611388,
+      "ParentId": 634306,
+      "Position": {
+        "x": -2.08561015,
+        "y": 0.4745,
+        "z": 4.57710075
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Base",
+      "ObjectId": 585558,
+      "ParentId": 611388,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.73365,
+        "y": 0.73,
+        "z": 0.73365
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "604628FF"
+      }
+    },
+    {
+      "Name": "Frame",
+      "ObjectId": 635558,
+      "ParentId": 611388,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cube (1)",
+      "ObjectId": 567464,
+      "ParentId": 635558,
+      "Position": {
+        "x": -0.365,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.07300001,
+        "z": 0.803000033
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (2)",
+      "ObjectId": 597258,
+      "ParentId": 635558,
+      "Position": {
+        "x": 0.365,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.07300001,
+        "z": 0.803000033
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (3)",
+      "ObjectId": 582966,
+      "ParentId": 635558,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.364999771
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.803000033,
+        "y": 0.07300001,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (4)",
+      "ObjectId": 582990,
+      "ParentId": 635558,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": -0.365000725
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.803000033,
+        "y": 0.07300001,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (5)",
+      "ObjectId": 608404,
+      "ParentId": 635558,
+      "Position": {
+        "x": 0.0,
+        "y": -0.365,
+        "z": -0.365000725
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.803000033,
+        "y": 0.07300001,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (6)",
+      "ObjectId": 590392,
+      "ParentId": 635558,
+      "Position": {
+        "x": 0.365,
+        "y": -0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.07300001,
+        "z": 0.803000033
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (7)",
+      "ObjectId": 570446,
+      "ParentId": 635558,
+      "Position": {
+        "x": 0.0,
+        "y": -0.365,
+        "z": 0.364999771
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.803000033,
+        "y": 0.07300001,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (8)",
+      "ObjectId": 580886,
+      "ParentId": 635558,
+      "Position": {
+        "x": -0.365,
+        "y": -0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.07300001,
+        "z": 0.803000033
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (9)",
+      "ObjectId": 639770,
+      "ParentId": 635558,
+      "Position": {
+        "x": 0.365,
+        "y": 0.0,
+        "z": 0.364999771
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.803000033,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (10)",
+      "ObjectId": 614684,
+      "ParentId": 635558,
+      "Position": {
+        "x": 0.365,
+        "y": 0.0,
+        "z": -0.365000725
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.803000033,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (11)",
+      "ObjectId": 566226,
+      "ParentId": 635558,
+      "Position": {
+        "x": -0.365,
+        "y": 0.0,
+        "z": -0.365000725
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.803000033,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (12)",
+      "ObjectId": 638934,
+      "ParentId": 635558,
+      "Position": {
+        "x": -0.365,
+        "y": 0.0,
+        "z": 0.364999771
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.803000033,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Planks",
+      "ObjectId": 575050,
+      "ParentId": 611388,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cube (28)",
+      "ObjectId": 608456,
+      "ParentId": 575050,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.146000013,
+        "z": 0.737300038
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (29)",
+      "ObjectId": 573248,
+      "ParentId": 575050,
+      "Position": {
+        "x": 0.0,
+        "y": -0.162060022,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.146000013,
+        "z": 0.737300038
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (30)",
+      "ObjectId": 598784,
+      "ParentId": 575050,
+      "Position": {
+        "x": 0.0,
+        "y": -0.30806,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.109500006,
+        "z": 0.737300038
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (31)",
+      "ObjectId": 581456,
+      "ParentId": 575050,
+      "Position": {
+        "x": 0.0,
+        "y": 0.162060022,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.146000013,
+        "z": 0.737300038
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (32)",
+      "ObjectId": 635640,
+      "ParentId": 575050,
+      "Position": {
+        "x": 0.0,
+        "y": 0.30806005,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.109500006,
+        "z": 0.737300038
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (33)",
+      "ObjectId": 620310,
+      "ParentId": 575050,
+      "Position": {
+        "x": 0.308059931,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.109500006,
+        "y": 0.737300038,
+        "z": 0.73
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (34)",
+      "ObjectId": 627928,
+      "ParentId": 575050,
+      "Position": {
+        "x": 0.1620599,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 0.737300038,
+        "z": 0.73
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (35)",
+      "ObjectId": 589892,
+      "ParentId": 575050,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 0.737300038,
+        "z": 0.73
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (36)",
+      "ObjectId": 589064,
+      "ParentId": 575050,
+      "Position": {
+        "x": -0.162060022,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 0.737300038,
+        "z": 0.73
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (37)",
+      "ObjectId": 627226,
+      "ParentId": 575050,
+      "Position": {
+        "x": -0.308059931,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.109500006,
+        "y": 0.737300038,
+        "z": 0.73
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Box",
+      "ObjectId": 586970,
+      "ParentId": 634306,
+      "Position": {
+        "x": -1.2337,
+        "y": 0.109500006,
+        "z": -1.16069984
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Base",
+      "ObjectId": 593578,
+      "ParentId": 586970,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.730730057,
+        "y": 0.730730057,
+        "z": 1.46073
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "604628FF"
+      }
+    },
+    {
+      "Name": "Frame",
+      "ObjectId": 585716,
+      "ParentId": 586970,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cube (1)",
+      "ObjectId": 574914,
+      "ParentId": 585716,
+      "Position": {
+        "x": -0.365,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.07300001,
+        "z": 1.533
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (2)",
+      "ObjectId": 592738,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.36499995,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.07300001,
+        "z": 1.533
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (3)",
+      "ObjectId": 567966,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.803000033,
+        "y": 0.07300001,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (4)",
+      "ObjectId": 568868,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": -0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.803000033,
+        "y": 0.07300001,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (5)",
+      "ObjectId": 620104,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.0,
+        "y": -0.365,
+        "z": -0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.803000033,
+        "y": 0.07300001,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (6)",
+      "ObjectId": 627006,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.36499995,
+        "y": -0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.07300001,
+        "z": 1.533
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (7)",
+      "ObjectId": 602048,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.0,
+        "y": -0.365,
+        "z": 0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.803000033,
+        "y": 0.07300001,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (8)",
+      "ObjectId": 580538,
+      "ParentId": 585716,
+      "Position": {
+        "x": -0.365,
+        "y": -0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.07300001,
+        "z": 1.533
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (9)",
+      "ObjectId": 638950,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.36499995,
+        "y": 0.0,
+        "z": 0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.803000033,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (10)",
+      "ObjectId": 574536,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.36499995,
+        "y": 0.0,
+        "z": -0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.803000033,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (11)",
+      "ObjectId": 631088,
+      "ParentId": 585716,
+      "Position": {
+        "x": -0.365,
+        "y": 0.0,
+        "z": -0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.803000033,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (12)",
+      "ObjectId": 581626,
+      "ParentId": 585716,
+      "Position": {
+        "x": -0.365,
+        "y": 0.0,
+        "z": 0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.803000033,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (13)",
+      "ObjectId": 632846,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 21.9999924,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 0.07300001,
+        "z": 1.53300011
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (16)",
+      "ObjectId": 632314,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 315.0
+      },
+      "Scale": {
+        "x": 0.146,
+        "y": 0.949,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (18)",
+      "ObjectId": 609872,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.729999542
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 44.9999962
+      },
+      "Scale": {
+        "x": 0.146,
+        "y": 0.949,
+        "z": 0.07300001
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (19)",
+      "ObjectId": 584062,
+      "ParentId": 585716,
+      "Position": {
+        "x": 0.36499995,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 66.99999,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 1.53300011,
+        "z": 0.146000013
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Cube (21)",
+      "ObjectId": 575028,
+      "ParentId": 585716,
+      "Position": {
+        "x": -0.365,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 21.9999981,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.07300001,
+        "y": 0.146,
+        "z": 1.533
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A2815FF"
+      }
+    },
+    {
+      "Name": "Planks",
+      "ObjectId": 586534,
+      "ParentId": 586970,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cube (16)",
+      "ObjectId": 600486,
+      "ParentId": 586534,
+      "Position": {
+        "x": 0.0,
+        "y": 0.30806005,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.109500006,
+        "z": 1.4673
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (34)",
+      "ObjectId": 566138,
+      "ParentId": 586534,
+      "Position": {
+        "x": 0.162060022,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 0.0073,
+        "z": 1.46
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (36)",
+      "ObjectId": 626514,
+      "ParentId": 586534,
+      "Position": {
+        "x": -0.162060022,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 0.737300038,
+        "z": 1.46
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (38)",
+      "ObjectId": 594540,
+      "ParentId": 586534,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 0.737300038,
+        "z": 1.46
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (39)",
+      "ObjectId": 580444,
+      "ParentId": 586534,
+      "Position": {
+        "x": 0.162060022,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.146000013,
+        "y": 0.737300038,
+        "z": 1.46
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (42)",
+      "ObjectId": 599906,
+      "ParentId": 586534,
+      "Position": {
+        "x": 0.308059931,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.109500006,
+        "y": 0.737300038,
+        "z": 1.46
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (41)",
+      "ObjectId": 638646,
+      "ParentId": 586534,
+      "Position": {
+        "x": -0.30806005,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.109500006,
+        "y": 0.737300038,
+        "z": 1.46
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (17)",
+      "ObjectId": 598610,
+      "ParentId": 586534,
+      "Position": {
+        "x": 0.0,
+        "y": 0.162060022,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.146000013,
+        "z": 1.4673
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (18)",
+      "ObjectId": 615238,
+      "ParentId": 586534,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.146000013,
+        "z": 1.4673
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (19)",
+      "ObjectId": 627238,
+      "ParentId": 586534,
+      "Position": {
+        "x": 0.0,
+        "y": -0.160599992,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.146000013,
+        "z": 1.4673
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "Cube (20)",
+      "ObjectId": 607594,
+      "ParentId": 586534,
+      "Position": {
+        "x": 0.0,
+        "y": -0.30806,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.109500006,
+        "z": 1.4673
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "5B4021FF"
+      }
+    },
+    {
+      "Name": "MilitaryCrate",
+      "ObjectId": 569866,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.24704,
+        "y": 0.07300001,
+        "z": 3.46750069
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cube",
+      "ObjectId": 599632,
+      "ParentId": 569866,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.73,
+        "y": 0.73,
+        "z": 1.825
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "0B3507FF"
+      }
+    },
+    {
+      "Name": "Cube (1)",
+      "ObjectId": 568718,
+      "ParentId": 569866,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.6934986
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.7665,
+        "y": 0.7665,
+        "z": 0.146000013
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "4B4B4BFF"
+      }
+    },
+    {
+      "Name": "Cube (2)",
+      "ObjectId": 585860,
+      "ParentId": 569866,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": -0.6935005
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.7665,
+        "y": 0.7665,
+        "z": 0.146000013
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "4B4B4BFF"
+      }
+    },
+    {
+      "Name": "Cube (3)",
+      "ObjectId": 621056,
+      "ParentId": 569866,
+      "Position": {
+        "x": 0.0,
+        "y": 0.6088201,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.0073,
+        "z": 1.83230007
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "676767FF"
+      }
+    },
+    {
+      "Name": "Cube (4)",
+      "ObjectId": 580410,
+      "ParentId": 569866,
+      "Position": {
+        "x": 0.0,
+        "y": 0.21607998,
+        "z": 0.306598663
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.438000023,
+        "z": 0.365
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "241F1FFF"
+      }
+    },
+    {
+      "Name": "Cube (5)",
+      "ObjectId": 616324,
+      "ParentId": 569866,
+      "Position": {
+        "x": 0.0,
+        "y": 0.21607998,
+        "z": -0.306600571
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.438000023,
+        "z": 0.365
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "241F1FFF"
+      }
+    },
+    {
+      "Name": "Cube (6)",
+      "ObjectId": 610606,
+      "ParentId": 569866,
+      "Position": {
+        "x": 0.0,
+        "y": 0.21607998,
+        "z": 0.8066492
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.438000023,
+        "z": 0.219000012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "241F1FFF"
+      }
+    },
+    {
+      "Name": "Cube (7)",
+      "ObjectId": 584924,
+      "ParentId": 569866,
+      "Position": {
+        "x": 0.0,
+        "y": 0.21607998,
+        "z": -0.806650162
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.438000023,
+        "z": 0.219000012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "241F1FFF"
+      }
+    },
+    {
+      "Name": "MilitaryCrate",
+      "ObjectId": 620810,
+      "ParentId": 634306,
+      "Position": {
+        "x": 3.24704,
+        "y": 0.07300001,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cube",
+      "ObjectId": 569440,
+      "ParentId": 620810,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.73,
+        "y": 0.73,
+        "z": 1.825
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "0B3507FF"
+      }
+    },
+    {
+      "Name": "Cube (1)",
+      "ObjectId": 597578,
+      "ParentId": 620810,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": 0.6935005
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.7665,
+        "y": 0.7665,
+        "z": 0.146000013
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "4B4B4BFF"
+      }
+    },
+    {
+      "Name": "Cube (2)",
+      "ObjectId": 614730,
+      "ParentId": 620810,
+      "Position": {
+        "x": 0.0,
+        "y": 0.365,
+        "z": -0.6935005
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.7665,
+        "y": 0.7665,
+        "z": 0.146000013
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "4B4B4BFF"
+      }
+    },
+    {
+      "Name": "Cube (3)",
+      "ObjectId": 602970,
+      "ParentId": 620810,
+      "Position": {
+        "x": 0.0,
+        "y": 0.6088201,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.0073,
+        "z": 1.83230007
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "676767FF"
+      }
+    },
+    {
+      "Name": "Cube (4)",
+      "ObjectId": 568176,
+      "ParentId": 620810,
+      "Position": {
+        "x": 0.0,
+        "y": 0.21607998,
+        "z": 0.306600571
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.438000023,
+        "z": 0.365
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "241F1FFF"
+      }
+    },
+    {
+      "Name": "Cube (5)",
+      "ObjectId": 623044,
+      "ParentId": 620810,
+      "Position": {
+        "x": 0.0,
+        "y": 0.21607998,
+        "z": -0.306600571
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.438000023,
+        "z": 0.365
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "241F1FFF"
+      }
+    },
+    {
+      "Name": "Cube (6)",
+      "ObjectId": 603026,
+      "ParentId": 620810,
+      "Position": {
+        "x": 0.0,
+        "y": 0.21607998,
+        "z": 0.806650162
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.438000023,
+        "z": 0.219000012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "241F1FFF"
+      }
+    },
+    {
+      "Name": "Cube (7)",
+      "ObjectId": 612234,
+      "ParentId": 620810,
+      "Position": {
+        "x": 0.0,
+        "y": 0.21607998,
+        "z": -0.806650162
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.737300038,
+        "y": 0.438000023,
+        "z": 0.219000012
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "241F1FFF"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5807 @@
+{
+  "RootObjectId": -8742,
+  "Blocks": [
+    {
+      "Name": "Quad (1)",
+      "ObjectId": -5748,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.402,
+        "y": 0.125,
+        "z": 1.33600044
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.25,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad",
+      "ObjectId": -3604,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 90.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 15.0,
+        "y": 15.0,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (2)",
+      "ObjectId": -7828,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.401999,
+        "y": 0.125,
+        "z": -4.0732
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.730425,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (3)",
+      "ObjectId": -9234,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.2018,
+        "y": 0.001,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (4)",
+      "ObjectId": -12912,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.346,
+        "y": 0.125,
+        "z": -7.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 179.999954,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.25,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (5)",
+      "ObjectId": -12898,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.0603,
+        "y": 0.125,
+        "z": -7.41
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 179.999954,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.712875,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (6)",
+      "ObjectId": -15510,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.40199947,
+        "y": 1.625,
+        "z": 1.33600044
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.25,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (7)",
+      "ObjectId": -15496,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.40199852,
+        "y": 1.625,
+        "z": -4.0732
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.730425,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (8)",
+      "ObjectId": -15476,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.346,
+        "y": 1.625,
+        "z": -7.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 179.999954,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.25,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (9)",
+      "ObjectId": -15490,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.0603,
+        "y": 1.625,
+        "z": -7.41
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 179.999954,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 6.712875,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (10)",
+      "ObjectId": -16068,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.402,
+        "y": 2.682,
+        "z": 0.1121
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.69775,
+        "y": 0.636075,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (11)",
+      "ObjectId": -16082,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.4453,
+        "y": 2.682,
+        "z": -7.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 179.999954,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.051375,
+        "y": 0.636075,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (12)",
+      "ObjectId": -16958,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.402,
+        "y": 3.049,
+        "z": -2.7447
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 9.411014,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (13)",
+      "ObjectId": -16944,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.7208,
+        "y": 3.049,
+        "z": -7.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 179.999954,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 9.3837,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Cube (2)",
+      "ObjectId": -18690,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.0,
+        "y": 0.125,
+        "z": -6.5559
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.3,
+        "y": 0.25,
+        "z": 1.7302
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Cube (3)",
+      "ObjectId": -21228,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.0,
+        "y": 0.125,
+        "z": -3.1893
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.3,
+        "y": 0.25,
+        "z": 2.22745967
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Cube (4)",
+      "ObjectId": -21524,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.6279,
+        "y": 0.125,
+        "z": -2.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.55555058,
+        "y": 0.25,
+        "z": 0.3
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Cube (5)",
+      "ObjectId": -23040,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.0,
+        "y": 1.625,
+        "z": -6.55589962
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.3,
+        "y": 2.75,
+        "z": 1.7302
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Cube (6)",
+      "ObjectId": -23026,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.0,
+        "y": 1.625,
+        "z": -3.1893
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.3,
+        "y": 2.75,
+        "z": 2.22745967
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Cube (7)",
+      "ObjectId": -23020,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.6279,
+        "y": 1.625,
+        "z": -2.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.55555058,
+        "y": 2.75,
+        "z": 0.3
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Cube (10)",
+      "ObjectId": -23422,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.6279,
+        "y": 3.04900026,
+        "z": -4.6338
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.55555058,
+        "y": 0.1,
+        "z": 5.56776047
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Cube (8)",
+      "ObjectId": -24216,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.0,
+        "y": 2.6926,
+        "z": -4.0774
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.3,
+        "y": 0.6147821,
+        "z": 4.003636
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (14)",
+      "ObjectId": -25554,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.0508,
+        "y": 4.4747,
+        "z": -7.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 179.999954,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.8405726,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (15)",
+      "ObjectId": -25544,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.0368,
+        "y": 5.9,
+        "z": -7.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 179.999954,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.86879134,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (16)",
+      "ObjectId": -26596,
+      "ParentId": -8742,
+      "Position": {
+        "x": 1.85000014,
+        "y": 4.4747,
+        "z": -4.636
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.574527,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (17)",
+      "ObjectId": -29174,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.636,
+        "y": 4.4747,
+        "z": -1.85
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.572298,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (18)",
+      "ObjectId": -31706,
+      "ParentId": -8742,
+      "Position": {
+        "x": 1.85000014,
+        "y": 5.9,
+        "z": -4.636
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.574527,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (19)",
+      "ObjectId": -31692,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.636,
+        "y": 5.9,
+        "z": -1.85
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 5.572298,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (20)",
+      "ObjectId": -32164,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.402,
+        "y": 5.9,
+        "z": 0.041
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.839429,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (21)",
+      "ObjectId": -32722,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.40199947,
+        "y": 4.47,
+        "z": 0.0405
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 3.841125,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (22)",
+      "ObjectId": -34104,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 0.125,
+        "z": -6.911
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (23)",
+      "ObjectId": -34098,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 1.625,
+        "z": -6.911
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (24)",
+      "ObjectId": -34088,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.967,
+        "y": 3.049,
+        "z": -6.911
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (25)",
+      "ObjectId": -34064,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 4.4747,
+        "z": -6.911
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (26)",
+      "ObjectId": -34074,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 5.9,
+        "z": -6.911
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (27)",
+      "ObjectId": -34888,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 0.125,
+        "z": -4.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (28)",
+      "ObjectId": -34894,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 1.625,
+        "z": -4.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (29)",
+      "ObjectId": -34904,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.967,
+        "y": 3.049,
+        "z": -4.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (30)",
+      "ObjectId": -34928,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 4.4747,
+        "z": -4.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (31)",
+      "ObjectId": -34918,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 5.9,
+        "z": -4.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (32)",
+      "ObjectId": -35150,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 0.125,
+        "z": -1.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (33)",
+      "ObjectId": -35144,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 1.625,
+        "z": -1.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (34)",
+      "ObjectId": -35134,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.967,
+        "y": 3.049,
+        "z": -1.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (35)",
+      "ObjectId": -35110,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 4.4747,
+        "z": -1.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (36)",
+      "ObjectId": -35120,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700013,
+        "y": 5.9,
+        "z": -1.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (37)",
+      "ObjectId": -36450,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.909,
+        "y": 0.125,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (38)",
+      "ObjectId": -36456,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.909,
+        "y": 1.625,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (39)",
+      "ObjectId": -36466,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.909,
+        "y": 3.049,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (40)",
+      "ObjectId": -36490,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.909,
+        "y": 4.4747,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (41)",
+      "ObjectId": -36480,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.909,
+        "y": 5.9,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (42)",
+      "ObjectId": -37016,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.409,
+        "y": 0.125,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (43)",
+      "ObjectId": -37010,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.409,
+        "y": 1.625,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (44)",
+      "ObjectId": -37000,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.409,
+        "y": 3.049,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (45)",
+      "ObjectId": -36976,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.409,
+        "y": 4.4747,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (46)",
+      "ObjectId": -36986,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.409,
+        "y": 5.9,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (47)",
+      "ObjectId": -37226,
+      "ParentId": -8742,
+      "Position": {
+        "x": 1.40899992,
+        "y": 0.125,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (48)",
+      "ObjectId": -37232,
+      "ParentId": -8742,
+      "Position": {
+        "x": 1.40899992,
+        "y": 1.625,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (49)",
+      "ObjectId": -37242,
+      "ParentId": -8742,
+      "Position": {
+        "x": 1.40899992,
+        "y": 3.049,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (50)",
+      "ObjectId": -37266,
+      "ParentId": -8742,
+      "Position": {
+        "x": 1.40899992,
+        "y": 4.4747,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (51)",
+      "ObjectId": -37256,
+      "ParentId": -8742,
+      "Position": {
+        "x": 1.40899992,
+        "y": 5.9,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (62)",
+      "ObjectId": -38912,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.409,
+        "y": 0.125,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (63)",
+      "ObjectId": -38906,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.409,
+        "y": 1.625,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (64)",
+      "ObjectId": -38896,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.409,
+        "y": 3.049,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (65)",
+      "ObjectId": -38872,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.409,
+        "y": 4.4747,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (66)",
+      "ObjectId": -38882,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.409,
+        "y": 5.9,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (67)",
+      "ObjectId": -39372,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.409,
+        "y": 0.125,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (68)",
+      "ObjectId": -39378,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.409,
+        "y": 1.625,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (69)",
+      "ObjectId": -39388,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.409,
+        "y": 3.049,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (70)",
+      "ObjectId": -39412,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.409,
+        "y": 4.4747,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (71)",
+      "ObjectId": -39402,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.409,
+        "y": 5.9,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (72)",
+      "ObjectId": -39550,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.40899992,
+        "y": 0.125,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (73)",
+      "ObjectId": -39544,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.40899992,
+        "y": 1.625,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (74)",
+      "ObjectId": -39534,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.40899992,
+        "y": 3.049,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (75)",
+      "ObjectId": -39510,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.40899992,
+        "y": 4.4747,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (76)",
+      "ObjectId": -39520,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.40899992,
+        "y": 5.9,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (77)",
+      "ObjectId": -39992,
+      "ParentId": -8742,
+      "Position": {
+        "x": 5.409,
+        "y": 0.125,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (78)",
+      "ObjectId": -39998,
+      "ParentId": -8742,
+      "Position": {
+        "x": 5.409,
+        "y": 1.625,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (79)",
+      "ObjectId": -40008,
+      "ParentId": -8742,
+      "Position": {
+        "x": 5.409,
+        "y": 3.049,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (80)",
+      "ObjectId": -40032,
+      "ParentId": -8742,
+      "Position": {
+        "x": 5.409,
+        "y": 4.4747,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (81)",
+      "ObjectId": -40022,
+      "ParentId": -8742,
+      "Position": {
+        "x": 5.409,
+        "y": 5.9,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (82)",
+      "ObjectId": -39978,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.409,
+        "y": 0.125,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (83)",
+      "ObjectId": -39972,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.409,
+        "y": 1.625,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (84)",
+      "ObjectId": -39962,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.409,
+        "y": 3.049,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (85)",
+      "ObjectId": -39938,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.409,
+        "y": 4.4747,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (86)",
+      "ObjectId": -39948,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.409,
+        "y": 5.9,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (91)",
+      "ObjectId": -39922,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.5910001,
+        "y": 5.9,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (92)",
+      "ObjectId": -40394,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 0.125,
+        "z": -6.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (93)",
+      "ObjectId": -40400,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 1.625,
+        "z": -6.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (94)",
+      "ObjectId": -40410,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 3.049,
+        "z": -6.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (95)",
+      "ObjectId": -40434,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 4.4747,
+        "z": -6.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (96)",
+      "ObjectId": -40424,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 5.9,
+        "z": -6.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (97)",
+      "ObjectId": -40688,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 0.125,
+        "z": -3.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (98)",
+      "ObjectId": -40682,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 1.625,
+        "z": -3.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (99)",
+      "ObjectId": -40672,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 3.049,
+        "z": -3.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (100)",
+      "ObjectId": -40648,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 4.4747,
+        "z": -3.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (101)",
+      "ObjectId": -40658,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 5.9,
+        "z": -3.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (102)",
+      "ObjectId": -40818,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 0.125,
+        "z": -0.410999775
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (103)",
+      "ObjectId": -40824,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 1.625,
+        "z": -0.410999775
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (104)",
+      "ObjectId": -40834,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 3.049,
+        "z": -0.410999775
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (105)",
+      "ObjectId": -40858,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 4.4747,
+        "z": -0.410999775
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (106)",
+      "ObjectId": -40848,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 5.9,
+        "z": -0.410999775
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (107)",
+      "ObjectId": -41668,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 0.125,
+        "z": -5.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (108)",
+      "ObjectId": -41662,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 1.625,
+        "z": -5.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (109)",
+      "ObjectId": -41652,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 3.049,
+        "z": -5.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (110)",
+      "ObjectId": -41628,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 4.4747,
+        "z": -5.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (111)",
+      "ObjectId": -41638,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 5.9,
+        "z": -5.411
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (112)",
+      "ObjectId": -41582,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 0.125,
+        "z": -2.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (113)",
+      "ObjectId": -41588,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 1.625,
+        "z": -2.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (114)",
+      "ObjectId": -41598,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 3.049,
+        "z": -2.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (115)",
+      "ObjectId": -41622,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 4.4747,
+        "z": -2.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (116)",
+      "ObjectId": -41612,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 5.9,
+        "z": -2.41099977
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (124)",
+      "ObjectId": -42570,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.865,
+        "y": 0.125,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.191893,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (127)",
+      "ObjectId": -42814,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.865,
+        "y": 0.625,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.191893,
+        "y": 0.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (130)",
+      "ObjectId": -43100,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.865,
+        "y": 1.265,
+        "z": 2.715
+      },
+      "Rotation": {
+        "x": 45.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.191893,
+        "y": 0.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (131)",
+      "ObjectId": -44052,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.92,
+        "y": 2.125,
+        "z": 2.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.02170038,
+        "y": 1.74997509,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (134)",
+      "ObjectId": -45364,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 0.125,
+        "z": -2.8223
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.17739248,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (137)",
+      "ObjectId": -45856,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 0.625,
+        "z": -2.8223
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.17739248,
+        "y": 0.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (140)",
+      "ObjectId": -46054,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.7322,
+        "y": 1.265,
+        "z": -2.8223
+      },
+      "Rotation": {
+        "x": 45.0000038,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.17739248,
+        "y": 0.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (145)",
+      "ObjectId": -46934,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.96699977,
+        "y": 2.125,
+        "z": -2.911
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.0,
+        "y": 1.74997509,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (146)",
+      "ObjectId": -47422,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.967,
+        "y": 3.049,
+        "z": -2.8938
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.03419971,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (147)",
+      "ObjectId": -47966,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.8962,
+        "y": 3.049,
+        "z": 2.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.0252,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (122)",
+      "ObjectId": -50522,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.2018,
+        "y": 0.001,
+        "z": 0.5
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (123)",
+      "ObjectId": -50646,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20180035,
+        "y": 0.001,
+        "z": 1.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (125)",
+      "ObjectId": -50762,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20180035,
+        "y": 0.001,
+        "z": 1.5
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (126)",
+      "ObjectId": -51290,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20179987,
+        "y": 0.001,
+        "z": -2.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (128)",
+      "ObjectId": -51284,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20179963,
+        "y": 0.001,
+        "z": -1.5
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (129)",
+      "ObjectId": -51270,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20179963,
+        "y": 0.001,
+        "z": -1.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (132)",
+      "ObjectId": -51264,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20180035,
+        "y": 0.001,
+        "z": -0.5
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (133)",
+      "ObjectId": -51394,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20179939,
+        "y": 0.001,
+        "z": -4.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (135)",
+      "ObjectId": -51400,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20179963,
+        "y": 0.001,
+        "z": -3.5
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (136)",
+      "ObjectId": -51414,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20179939,
+        "y": 0.001,
+        "z": -3.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (138)",
+      "ObjectId": -51420,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20179963,
+        "y": 0.001,
+        "z": -2.5
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (139)",
+      "ObjectId": -51542,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.201799,
+        "y": 0.001,
+        "z": -6.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (141)",
+      "ObjectId": -51536,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.201799,
+        "y": 0.001,
+        "z": -5.5
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (142)",
+      "ObjectId": -51522,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20179915,
+        "y": 0.001,
+        "z": -5.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (143)",
+      "ObjectId": -51516,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20179939,
+        "y": 0.001,
+        "z": -4.5
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (144)",
+      "ObjectId": -51756,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.201799,
+        "y": 0.001,
+        "z": -6.5
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (148)",
+      "ObjectId": -51880,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.201799,
+        "y": 0.001,
+        "z": -7.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (149)",
+      "ObjectId": -52824,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.04820013,
+        "y": 0.001,
+        "z": -2.50349927
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (150)",
+      "ObjectId": -52818,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.54820037,
+        "y": 0.001,
+        "z": -2.50329876
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (151)",
+      "ObjectId": -52804,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.04820013,
+        "y": 0.001,
+        "z": -2.50319886
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (152)",
+      "ObjectId": -52798,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.54819965,
+        "y": 0.001,
+        "z": -2.50299931
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (153)",
+      "ObjectId": -52758,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.951799154,
+        "y": 0.001,
+        "z": -2.50399971
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (154)",
+      "ObjectId": -52764,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.45179975,
+        "y": 0.001,
+        "z": -2.5039
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (155)",
+      "ObjectId": -52778,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.04820037,
+        "y": 0.001,
+        "z": -2.50369978
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (156)",
+      "ObjectId": -52784,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.548199654,
+        "y": 0.001,
+        "z": -2.50359917
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (157)",
+      "ObjectId": -52744,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.951799,
+        "y": 0.001,
+        "z": -2.5045
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (158)",
+      "ObjectId": -52738,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.45180035,
+        "y": 0.001,
+        "z": -2.5044
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (159)",
+      "ObjectId": -52724,
+      "ParentId": -8742,
+      "Position": {
+        "x": 1.95179963,
+        "y": 0.001,
+        "z": -2.5043
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (160)",
+      "ObjectId": -52718,
+      "ParentId": -8742,
+      "Position": {
+        "x": 1.45179951,
+        "y": 0.001,
+        "z": -2.5041
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (161)",
+      "ObjectId": -52678,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.95179939,
+        "y": 0.001,
+        "z": -2.50510073
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (162)",
+      "ObjectId": -52684,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.4518013,
+        "y": 0.001,
+        "z": -2.50490022
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (163)",
+      "ObjectId": -52698,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.95179844,
+        "y": 0.001,
+        "z": -2.5048
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (164)",
+      "ObjectId": -52704,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.45179844,
+        "y": 0.001,
+        "z": -2.50470018
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (165)",
+      "ObjectId": -52664,
+      "ParentId": -8742,
+      "Position": {
+        "x": 5.45180035,
+        "y": 0.001,
+        "z": -2.50520062
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (166)",
+      "ObjectId": -52658,
+      "ParentId": -8742,
+      "Position": {
+        "x": 5.9518,
+        "y": 0.001,
+        "z": -2.50530124
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (167)",
+      "ObjectId": -53298,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.4518,
+        "y": 0.001,
+        "z": -2.50530124
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (168)",
+      "ObjectId": -53522,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.20180035,
+        "y": 0.001,
+        "z": 2.0
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -10.4025831,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (169)",
+      "ObjectId": -53790,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.96700025,
+        "y": 4.4747,
+        "z": -2.78600049
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.25,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (170)",
+      "ObjectId": -54152,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.9565,
+        "y": 4.4747,
+        "z": 2.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.40505266,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (171)",
+      "ObjectId": -54472,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.9841,
+        "y": 5.9,
+        "z": 2.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.46017933,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (172)",
+      "ObjectId": -54894,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.96700025,
+        "y": 5.9,
+        "z": -2.78600121
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 7.24979973,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (173)",
+      "ObjectId": -55364,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.25,
+        "y": 5.943,
+        "z": -2.25000048
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 10.5,
+        "y": 10.5,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "434343FF"
+      }
+    },
+    {
+      "Name": "Quad (87)",
+      "ObjectId": -67884,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.5910001,
+        "y": 0.125,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (88)",
+      "ObjectId": -67890,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.5910001,
+        "y": 1.625,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (89)",
+      "ObjectId": -67900,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.5910001,
+        "y": 3.049,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (90)",
+      "ObjectId": -67914,
+      "ParentId": -8742,
+      "Position": {
+        "x": -0.5910001,
+        "y": 4.4747,
+        "z": 2.45
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (52)",
+      "ObjectId": -71546,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700048,
+        "y": 0.125,
+        "z": 1.58900023
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (53)",
+      "ObjectId": -71552,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700048,
+        "y": 1.625,
+        "z": 1.58900023
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (54)",
+      "ObjectId": -71562,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700037,
+        "y": 3.049,
+        "z": 1.58900023
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (55)",
+      "ObjectId": -71586,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700048,
+        "y": 4.4747,
+        "z": 1.58900023
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (56)",
+      "ObjectId": -71576,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.96700048,
+        "y": 5.9,
+        "z": 1.58900023
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (117)",
+      "ObjectId": -72360,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 0.125,
+        "z": 0.5890002
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (118)",
+      "ObjectId": -72354,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 1.625,
+        "z": 0.5890002
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (119)",
+      "ObjectId": -72344,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 3.049,
+        "z": 0.5890002
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (120)",
+      "ObjectId": -72320,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 4.4747,
+        "z": 0.5890002
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (121)",
+      "ObjectId": -72330,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.467,
+        "y": 5.9,
+        "z": 0.5890002
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (57)",
+      "ObjectId": -72902,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.59100008,
+        "y": 0.125,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.25,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (58)",
+      "ObjectId": -72896,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.59100008,
+        "y": 1.625,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (59)",
+      "ObjectId": -72886,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.59100008,
+        "y": 3.049,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Quad (60)",
+      "ObjectId": -72862,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.59100008,
+        "y": 4.4747,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 2.75275016,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Quad (61)",
+      "ObjectId": -72872,
+      "ParentId": -8742,
+      "Position": {
+        "x": -1.59100008,
+        "y": 5.9,
+        "z": 1.95
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "3A3A3AFF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": -68160,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.9054,
+        "y": 2.811,
+        "z": 2.924
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.100000009,
+        "y": 3.688451,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "717171FF"
+      }
+    },
+    {
+      "Name": "Cylinder (1)",
+      "ObjectId": -69858,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.9054,
+        "y": 2.671,
+        "z": 2.924
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.100000009,
+        "y": 3.688451,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "717171FF"
+      }
+    },
+    {
+      "Name": "Cylinder (2)",
+      "ObjectId": -70066,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.9054,
+        "y": 2.533,
+        "z": 2.924
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.100000009,
+        "y": 3.688451,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "717171FF"
+      }
+    },
+    {
+      "Name": "Cylinder (3)",
+      "ObjectId": -70366,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.95,
+        "y": 2.81,
+        "z": -2.892
+      },
+      "Rotation": {
+        "x": 6.83018925E-06,
+        "y": 270.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 3.688451,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "717171FF"
+      }
+    },
+    {
+      "Name": "Cylinder (4)",
+      "ObjectId": -70352,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.95,
+        "y": 2.66999984,
+        "z": -2.89199972
+      },
+      "Rotation": {
+        "x": 6.83018925E-06,
+        "y": 270.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 3.688451,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "717171FF"
+      }
+    },
+    {
+      "Name": "Cylinder (5)",
+      "ObjectId": -70346,
+      "ParentId": -8742,
+      "Position": {
+        "x": -2.95,
+        "y": 2.53199983,
+        "z": -2.89199972
+      },
+      "Rotation": {
+        "x": 6.83018925E-06,
+        "y": 270.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 3.688451,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "717171FF"
+      }
+    },
+    {
+      "Name": "Cylinder (6)",
+      "ObjectId": -75552,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.0,
+        "y": 5.931,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "5B5B5BFF"
+      }
+    },
+    {
+      "Name": "Cylinder (7)",
+      "ObjectId": -76828,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.0,
+        "y": 5.926,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.9,
+        "y": 0.1,
+        "z": 0.9
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Cylinder (8)",
+      "ObjectId": -77568,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.0,
+        "y": 5.931,
+        "z": -6.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "5B5B5BFF"
+      }
+    },
+    {
+      "Name": "Cylinder (9)",
+      "ObjectId": -77562,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.0,
+        "y": 5.926,
+        "z": -6.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.9,
+        "y": 0.1,
+        "z": 0.9
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Cylinder (10)",
+      "ObjectId": -77640,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.75,
+        "y": 3.01000023,
+        "z": -4.75
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.0,
+        "y": 0.1,
+        "z": 1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "5B5B5BFF"
+      }
+    },
+    {
+      "Name": "Cylinder (11)",
+      "ObjectId": -77646,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.75,
+        "y": 3.005,
+        "z": -4.75
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.9,
+        "y": 0.1,
+        "z": 0.9
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "LightSource",
+      "ObjectId": -73184,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.0,
+        "y": 5.5,
+        "z": 0.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 3.0,
+        "Range": 20.0,
+        "Shadows": true
+      }
+    },
+    {
+      "Name": "LightSource (1)",
+      "ObjectId": -73200,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.0,
+        "y": 5.5,
+        "z": -6.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 3.0,
+        "Range": 20.0,
+        "Shadows": true
+      }
+    },
+    {
+      "Name": "LightSource (2)",
+      "ObjectId": -73216,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.75,
+        "y": 2.5,
+        "z": -4.75
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFFFFF",
+        "Intensity": 3.0,
+        "Range": 10.0,
+        "Shadows": true
+      }
+    },
+    {
+      "Name": "LightSource (3)",
+      "ObjectId": -77972,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.0,
+        "y": 5.5,
+        "z": 0.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "8E8E8EFF",
+        "Intensity": 1.0,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "LightSource (4)",
+      "ObjectId": -77966,
+      "ParentId": -8742,
+      "Position": {
+        "x": 0.0,
+        "y": 5.5,
+        "z": -6.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "8E8E8EFF",
+        "Intensity": 1.0,
+        "Range": 10.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "LightSource (5)",
+      "ObjectId": -77960,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.75,
+        "y": 2.5,
+        "z": -4.75
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "8E8E8EFF",
+        "Intensity": 1.0,
+        "Range": 5.0,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "Cylinder (12)",
+      "ObjectId": -78174,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.75,
+        "y": 0.481,
+        "z": -7.25
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 0.5,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "5B5B5BFF"
+      }
+    },
+    {
+      "Name": "Cylinder (13)",
+      "ObjectId": -79062,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.75,
+        "y": 0.481,
+        "z": -7.25
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 0.5,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "5B5B5BFF"
+      }
+    },
+    {
+      "Name": "Cylinder (14)",
+      "ObjectId": -79334,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.75,
+        "y": 0.481,
+        "z": -6.25
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 0.5,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "5B5B5BFF"
+      }
+    },
+    {
+      "Name": "Cylinder (15)",
+      "ObjectId": -79320,
+      "ParentId": -8742,
+      "Position": {
+        "x": 2.75,
+        "y": 0.481,
+        "z": -6.25
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 0.5,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "5B5B5BFF"
+      }
+    },
+    {
+      "Name": "Cube (9)",
+      "ObjectId": -79570,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.758,
+        "y": 0.944,
+        "z": -6.765
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 2.25,
+        "y": 0.1,
+        "z": 1.25
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "A4A4A4FF"
+      }
+    },
+    {
+      "Name": "Cube (11)",
+      "ObjectId": -81330,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.556,
+        "y": 0.9841,
+        "z": -6.539
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.4,
+        "y": 0.0338800028,
+        "z": 0.5
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "Cube (12)",
+      "ObjectId": -83076,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.5,
+        "y": 0.989,
+        "z": -6.72
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.15,
+        "y": 0.0338800028,
+        "z": 0.15
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "737373FF"
+      }
+    },
+    {
+      "Name": "Cube (13)",
+      "ObjectId": -84262,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.7393,
+        "y": 0.989,
+        "z": -6.712
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (14)",
+      "ObjectId": -85104,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.688,
+        "y": 0.989,
+        "z": -6.6901
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.18745,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (15)",
+      "ObjectId": -85388,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.678,
+        "y": 0.989,
+        "z": -6.654
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.18745,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (16)",
+      "ObjectId": -85588,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.6867,
+        "y": 0.989,
+        "z": -6.6136
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.14851664,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (17)",
+      "ObjectId": -86368,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.695,
+        "y": 0.989,
+        "z": -6.559
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (18)",
+      "ObjectId": -86880,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.5611,
+        "y": 0.989,
+        "z": -6.5598
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.359885246,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (19)",
+      "ObjectId": -87148,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.5626,
+        "y": 0.989,
+        "z": -6.5207
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.335700959,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (20)",
+      "ObjectId": -87352,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.5459,
+        "y": 0.989,
+        "z": -6.4833
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.347577155,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (21)",
+      "ObjectId": -87346,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.5336,
+        "y": 0.989,
+        "z": -6.4481
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.352075726,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (22)",
+      "ObjectId": -87428,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.5201,
+        "y": 0.989,
+        "z": -6.4148
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.359885246,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (23)",
+      "ObjectId": -87434,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.56342,
+        "y": 0.989,
+        "z": -6.36366
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.2487203,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (24)",
+      "ObjectId": -87644,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.503,
+        "y": 0.989,
+        "z": -6.335
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 0.0338800028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (25)",
+      "ObjectId": -88896,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.5659,
+        "y": 0.98971,
+        "z": -6.4776
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.136545837,
+        "y": 0.0352721028,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FFA700FF"
+      }
+    },
+    {
+      "Name": "Cube (26)",
+      "ObjectId": -89806,
+      "ParentId": -8742,
+      "Position": {
+        "x": 4.63035,
+        "y": 0.98934,
+        "z": -6.38314
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 343.97876,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.09918697,
+        "y": 0.0345586538,
+        "z": 0.02
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "FFB100FF"
+      }
+    },
+    {
+      "Name": "Cube (27)",
+      "ObjectId": -90610,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.334,
+        "y": 0.963,
+        "z": -6.58
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.3,
+        "y": 0.1,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (28)",
+      "ObjectId": -91846,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.334,
+        "y": 1.043,
+        "z": -6.58
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.05,
+        "y": 0.1,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (29)",
+      "ObjectId": -92126,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.334,
+        "y": 1.287,
+        "z": -6.58
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.7,
+        "y": 0.4,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (30)",
+      "ObjectId": -93716,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.334,
+        "y": 1.287,
+        "z": -6.577
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.65,
+        "y": 0.35,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "414141FF"
+      }
+    },
+    {
+      "Name": "Cube (31)",
+      "ObjectId": -95018,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.5347,
+        "y": 0.963,
+        "z": -6.3214
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 12.0298176,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.60483,
+        "y": 0.1,
+        "z": 0.211240008
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cube (32)",
+      "ObjectId": -95476,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.2962,
+        "y": 0.969,
+        "z": -6.3107
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 12.0298176,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 0.1,
+        "z": 0.1
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "525252FF"
+      }
+    },
+    {
+      "Name": "Cube (33)",
+      "ObjectId": -96630,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.5932,
+        "y": 0.969,
+        "z": -6.3294
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 12.0298176,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.427510023,
+        "y": 0.1,
+        "z": 0.1808
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "525252FF"
+      }
+    },
+    {
+      "Name": "Cube (34)",
+      "ObjectId": -97194,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.321,
+        "y": 0.969,
+        "z": -6.198
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 12.0298176,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.1,
+        "y": 0.1,
+        "z": 0.03
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "525252FF"
+      }
+    },
+    {
+      "Name": "Cube (35)",
+      "ObjectId": -98724,
+      "ParentId": -8742,
+      "Position": {
+        "x": 3.3152,
+        "y": 0.969,
+        "z": -6.2253
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 12.0298176,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.03,
+        "y": 0.1,
+        "z": 0.03
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "525252FF"
+      }
+    },
+    {
+      "Name": "Cylinder (16)",
+      "ObjectId": -102062,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.405,
+        "y": 1.417,
+        "z": -4.75
+      },
+      "Rotation": {
+        "x": 346.6215,
+        "y": -1.31638353E-06,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.7,
+        "y": 0.01,
+        "z": 0.6
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (17)",
+      "ObjectId": -103444,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.405,
+        "y": 1.417,
+        "z": -4.75
+      },
+      "Rotation": {
+        "x": 55.619976,
+        "y": 1.51196173E-05,
+        "z": 90.0000153
+      },
+      "Scale": {
+        "x": 0.75,
+        "y": 0.01,
+        "z": 0.6
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (18)",
+      "ObjectId": -103748,
+      "ParentId": -8742,
+      "Position": {
+        "x": 7.405,
+        "y": 1.417,
+        "z": -4.75
+      },
+      "Rotation": {
+        "x": 26.8662224,
+        "y": 3.828306E-06,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.5,
+        "y": 0.01,
+        "z": 0.8
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Quad (174)",
+      "ObjectId": -108136,
+      "ParentId": -8742,
+      "Position": {
+        "x": 6.9518,
+        "y": 0.00100017886,
+        "z": -2.50544381
+      },
+      "Rotation": {
+        "x": 270.0,
+        "y": 90.01633,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": -9.911581,
+        "y": -0.05,
+        "z": -1.0
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 5,
+        "Color": "000000FF"
+      }
+    }
+  ]
+}

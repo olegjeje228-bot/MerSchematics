@@ -1,0 +1,86 @@
+[
+  {
+    "Health": 50.0,
+    "ArmorEfficient": 10,
+    "DeadType": 6,
+    "DeadDelay": 0.0,
+    "ResetHPTo": 0.0,
+    "ObjectId": "215",
+    "whitelistWeapons": [
+      {
+        "ItemType": 13,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 16,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 17,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 18,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 25,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 20,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 21,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 23,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 24,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 30,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 39,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 40,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 41,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 52,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 47,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 48,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 53,
+        "CustomItemId": 0
+      },
+      {
+        "ItemType": 50,
+        "CustomItemId": 0
+      }
+    ],
+    "warheadActionType": 0,
+    "DoNotDestroyAfterDeath": false
+  }
+]

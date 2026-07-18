@@ -1,0 +1,1147 @@
+{
+  "RootObjectId": -49422,
+  "Blocks": [
+    {
+      "Name": "do not touch",
+      "ObjectId": -49324,
+      "ParentId": -49422,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49436,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.0,
+        "y": -0.08442998,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 45.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.2464542,
+        "y": 0.0250000022,
+        "z": 0.0249999985
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49428,
+      "ParentId": -49324,
+      "Position": {
+        "x": 8.742278E-12,
+        "y": -0.0878000259,
+        "z": 0.0001
+      },
+      "Rotation": {
+        "x": 30.0000076,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.246454254,
+        "y": 0.025,
+        "z": 0.0142
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49390,
+      "ParentId": -49324,
+      "Position": {
+        "x": -8.742278E-12,
+        "y": -0.0878000259,
+        "z": -0.0001
+      },
+      "Rotation": {
+        "x": 330.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.2464542,
+        "y": 0.025000006,
+        "z": 0.0141999992
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49344,
+      "ParentId": -49324,
+      "Position": {
+        "x": -6.906399E-10,
+        "y": -0.07789993,
+        "z": -0.0079
+      },
+      "Rotation": {
+        "x": 59.670002,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.246454254,
+        "y": 0.025000006,
+        "z": 0.0251000039
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49314,
+      "ParentId": -49324,
+      "Position": {
+        "x": 6.906399E-10,
+        "y": -0.07789993,
+        "z": 0.0079
+      },
+      "Rotation": {
+        "x": 300.33,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.2464542,
+        "y": 0.0249999948,
+        "z": 0.0250999983
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49300,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.31,
+        "y": 0.013,
+        "z": 0.18
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49374,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.0,
+        "y": -0.0334999561,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.29,
+        "y": 0.085,
+        "z": 0.16
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49394,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.0,
+        "y": -0.08739996,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.0199999865,
+        "y": 0.95,
+        "z": 0.019999994
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49328,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.961662,
+        "y": -0.08739996,
+        "z": 8.407116E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.0325,
+        "y": 0.0257000122,
+        "z": 0.03249999
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49386,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.961662,
+        "y": -0.08739996,
+        "z": -8.407116E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.0325,
+        "y": 0.0257000122,
+        "z": 0.03249999
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49318,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.9655,
+        "y": -0.112100005,
+        "z": -8.440669E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 30.0000076
+      },
+      "Scale": {
+        "x": 0.015,
+        "y": 0.05,
+        "z": 0.0094
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49322,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.9666,
+        "y": -0.112100005,
+        "z": -0.0007800845
+      },
+      "Rotation": {
+        "x": 5.00000238,
+        "y": -1.07129353E-07,
+        "z": 27.5
+      },
+      "Scale": {
+        "x": 0.019999994,
+        "y": 0.05499999,
+        "z": 0.009400002
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49296,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.9666,
+        "y": -0.112100005,
+        "z": 0.0007799155
+      },
+      "Rotation": {
+        "x": 354.999969,
+        "y": 0.0,
+        "z": 27.5
+      },
+      "Scale": {
+        "x": 0.0199999977,
+        "y": 0.05500001,
+        "z": 0.009399998
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49402,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.9669,
+        "y": -0.112100005,
+        "z": -8.45290842E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 27.4999981
+      },
+      "Scale": {
+        "x": 0.0199999921,
+        "y": 0.055,
+        "z": 0.009499998
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49288,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.9655,
+        "y": -0.112100005,
+        "z": 8.440669E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 30.0000076
+      },
+      "Scale": {
+        "x": 0.015,
+        "y": 0.05,
+        "z": 0.0094
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49244,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.9666,
+        "y": -0.112100005,
+        "z": 0.0007800845
+      },
+      "Rotation": {
+        "x": 5.00000238,
+        "y": 180.0,
+        "z": 27.5
+      },
+      "Scale": {
+        "x": 0.0200000014,
+        "y": 0.0549999848,
+        "z": 0.009400004
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49252,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.9666,
+        "y": -0.112100005,
+        "z": -0.0007799155
+      },
+      "Rotation": {
+        "x": 354.999969,
+        "y": 180.0,
+        "z": 27.5
+      },
+      "Scale": {
+        "x": 0.0200000051,
+        "y": 0.05500001,
+        "z": 0.0094
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49382,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.9669,
+        "y": -0.112100005,
+        "z": 8.45290842E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 27.4999981
+      },
+      "Scale": {
+        "x": 0.0200000033,
+        "y": 0.055,
+        "z": 0.0095
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49268,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.0,
+        "y": -0.175400019,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.0635,
+        "y": 1.0,
+        "z": 0.06349999
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "FFFFFFFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49352,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.97858,
+        "y": -0.175400019,
+        "z": 8.55501838E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.09400007,
+        "y": 0.0280000083,
+        "z": 0.0939999744
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49272,
+      "ParentId": -49324,
+      "Position": {
+        "x": -1.0037,
+        "y": -0.175400019,
+        "z": 8.7746244E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.09400008,
+        "y": 0.0150000034,
+        "z": 0.0939999744
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49440,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.97858,
+        "y": -0.175400019,
+        "z": -8.55501838E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.09400008,
+        "y": 0.0280000083,
+        "z": 0.09400008
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49420,
+      "ParentId": -49324,
+      "Position": {
+        "x": 1.0037,
+        "y": -0.175400019,
+        "z": -8.7746244E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.0940000862,
+        "y": 0.0150000034,
+        "z": 0.09400008
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49364,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.964,
+        "y": -0.227299929,
+        "z": 8.42755554E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.011344,
+        "y": 0.02563,
+        "z": 0.01865
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49256,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.964,
+        "y": -0.22296,
+        "z": 0.008920084
+      },
+      "Rotation": {
+        "x": 31.655,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.011343997,
+        "y": 0.0287599955,
+        "z": 0.0186999943
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49332,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.964,
+        "y": -0.22296,
+        "z": -0.008919916
+      },
+      "Rotation": {
+        "x": 328.345,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.011343997,
+        "y": 0.0287599955,
+        "z": 0.0186999943
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49276,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.923999965,
+        "y": -0.230799913,
+        "z": 8.077864E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0217,
+        "y": 0.0065,
+        "z": 0.267
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "484848FF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49280,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.923999965,
+        "y": -0.221549988,
+        "z": 0.131370068
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0217,
+        "y": 0.025,
+        "z": 0.0065
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "484848FF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49248,
+      "ParentId": -49324,
+      "Position": {
+        "x": -0.923999965,
+        "y": -0.221549988,
+        "z": -0.131369919
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0217,
+        "y": 0.025,
+        "z": 0.0065
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "484848FF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49416,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.0,
+        "y": -0.232159972,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 90.0
+      },
+      "Scale": {
+        "x": 0.0109999981,
+        "y": 0.96,
+        "z": 0.0109999971
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49260,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.964,
+        "y": -0.227299929,
+        "z": -8.42755554E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.011344,
+        "y": 0.02563,
+        "z": 0.01865
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49356,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.964,
+        "y": -0.22296,
+        "z": -0.008920084
+      },
+      "Rotation": {
+        "x": 31.655,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0113440026,
+        "y": 0.0287599936,
+        "z": 0.0187000055
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49412,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.964,
+        "y": -0.22296,
+        "z": 0.008919916
+      },
+      "Rotation": {
+        "x": 328.345,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0113440026,
+        "y": 0.0287599936,
+        "z": 0.0187000055
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49284,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.923999965,
+        "y": -0.230799913,
+        "z": -8.077864E-08
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0217,
+        "y": 0.0065,
+        "z": 0.267
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "484848FF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49406,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.923999965,
+        "y": -0.221549988,
+        "z": -0.131370068
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0217,
+        "y": 0.025,
+        "z": 0.0065
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "484848FF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49378,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.923999965,
+        "y": -0.221549988,
+        "z": 0.131369919
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.0217,
+        "y": 0.025,
+        "z": 0.0065
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "484848FF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49432,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.0,
+        "y": -0.114186049,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.90103,
+        "y": 0.009,
+        "z": 0.133
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -49264,
+      "ParentId": -49324,
+      "Position": {
+        "x": 8.160916E-09,
+        "y": -0.1652,
+        "z": 0.09335
+      },
+      "Rotation": {
+        "x": 60.0000038,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.90103,
+        "y": 0.009,
+        "z": 0.123
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "5-1",
+      "ObjectId": -54546,
+      "ParentId": -49324,
+      "Position": {
+        "x": -8.160916E-09,
+        "y": -0.1652,
+        "z": -0.09335
+      },
+      "Rotation": {
+        "x": 300.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 1.90103,
+        "y": 0.009,
+        "z": 0.123
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "6A6A6AFF"
+      }
+    },
+    {
+      "Name": "DecorativeLight",
+      "ObjectId": -49310,
+      "ParentId": -49324,
+      "Position": {
+        "x": 0.0,
+        "y": -0.25,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "DecorativeLight",
+      "ObjectId": -49360,
+      "ParentId": -49310,
+      "Position": {
+        "x": -0.15,
+        "y": 0.024,
+        "z": 0.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFE3FF",
+        "Intensity": 10.0,
+        "Range": 0.5,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "DecorativeLight",
+      "ObjectId": -49340,
+      "ParentId": -49310,
+      "Position": {
+        "x": -0.45,
+        "y": 0.024,
+        "z": 0.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFE3FF",
+        "Intensity": 10.0,
+        "Range": 0.5,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "DecorativeLight",
+      "ObjectId": -49368,
+      "ParentId": -49310,
+      "Position": {
+        "x": -0.75,
+        "y": 0.024,
+        "z": 0.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFE3FF",
+        "Intensity": 10.0,
+        "Range": 0.5,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "DecorativeLight",
+      "ObjectId": -49444,
+      "ParentId": -49310,
+      "Position": {
+        "x": 0.15,
+        "y": 0.024,
+        "z": 0.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFE3FF",
+        "Intensity": 10.0,
+        "Range": 0.5,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "DecorativeLight",
+      "ObjectId": -49398,
+      "ParentId": -49310,
+      "Position": {
+        "x": 0.45,
+        "y": 0.024,
+        "z": 0.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFE3FF",
+        "Intensity": 10.0,
+        "Range": 0.5,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "DecorativeLight",
+      "ObjectId": -49292,
+      "ParentId": -49310,
+      "Position": {
+        "x": 0.75,
+        "y": 0.024,
+        "z": 0.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFE3FF",
+        "Intensity": 10.0,
+        "Range": 0.5,
+        "Shadows": false
+      }
+    },
+    {
+      "Name": "can change",
+      "ObjectId": -49370,
+      "ParentId": -49422,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "main light ",
+      "ObjectId": -49348,
+      "ParentId": -49370,
+      "Position": {
+        "x": 0.0,
+        "y": -1.0,
+        "z": 0.0
+      },
+      "BlockType": 2,
+      "Properties": {
+        "Color": "FFFFE3FF",
+        "Intensity": 2.0,
+        "Range": 15.0,
+        "Shadows": false
+      }
+    }
+  ]
+}
